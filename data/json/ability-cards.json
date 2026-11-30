@@ -2680,6 +2680,7 @@
                             "Type": "spirit"
                         }
                     },
+                    "CardResourceGenPctScale": 8,
                     "ClubSlowPercent": 12,
                     "DescKey": "citadel_ability_card_toss_t3_desc"
                 }
@@ -5473,9 +5474,9 @@
                     "Name": null,
                     "Value": 250
                 },
-                "MinSlowPercent": {
+                "MinEffectivenessPercent": {
                     "Name": null,
-                    "Value": 24
+                    "Value": 25
                 },
                 "PathWidth": {
                     "Name": null,
@@ -10399,7 +10400,7 @@
                         {
                             "Key": "PulseDPS",
                             "Name": "DPS",
-                            "Value": 70,
+                            "Value": 65,
                             "Scale": {
                                 "Value": 1.3,
                                 "Type": "spirit"
@@ -10409,7 +10410,7 @@
                         {
                             "Key": "HealthStealPctHero",
                             "Name": "Hero Lifesteal",
-                            "Value": 90,
+                            "Value": 70,
                             "Scale": {
                                 "Value": 1,
                                 "Type": "healing"
@@ -10461,8 +10462,9 @@
                     "Radius": 4
                 },
                 {
-                    "PulseDPS": 50.0,
+                    "PulseDPS": 40.0,
                     "AbilityCooldown": -40.0,
+                    "HealthStealPctHero": 20,
                     "DescKey": "ability_warden_riot_protocol_t2_desc"
                 },
                 {
@@ -10504,7 +10506,7 @@
                 },
                 "Radius": {
                     "Name": "Radius",
-                    "Value": 12,
+                    "Value": 11,
                     "Scale": {
                         "Value": 1,
                         "Type": "radius"
@@ -31609,9 +31611,9 @@
                     {
                         "Key": "MeleeSpiritDamage",
                         "Name": "Light Melee Spirit Damage",
-                        "Value": 0,
+                        "Value": 26,
                         "Scale": {
-                            "Value": 0.0,
+                            "Value": 0.32,
                             "Type": "spirit"
                         },
                         "Type": "tech_damage"

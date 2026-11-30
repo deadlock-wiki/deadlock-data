@@ -696,9 +696,9 @@
         "MeleeLifestealNonHeroPct": 60,
         "MeleeResist": 25,
         "MeleeSpiritDamage": {
-            "Value": 0,
+            "Value": 26,
             "Scale": {
-                "Value": 0.0,
+                "Value": 0.32,
                 "Type": "spirit"
             }
         },
@@ -7699,7 +7699,7 @@
         "MaxGroundDashReductionPercent": -18,
         "MaxSlowPercent": 16,
         "MaxSlowTime": 2.5,
-        "MinSlowPercent": 24,
+        "MinEffectivenessPercent": 25,
         "Name": "Arctic Beam",
         "PathLength": {
             "Value": 25,
@@ -16302,7 +16302,7 @@
             }
         },
         "HealthStealPctHero": {
-            "Value": 90,
+            "Value": 70,
             "Scale": {
                 "Value": 1,
                 "Type": "healing"
@@ -16312,7 +16312,7 @@
         "Key": "ability_warden_riot_protocol",
         "Name": "Last Stand",
         "PulseDPS": {
-            "Value": 70,
+            "Value": 65,
             "Scale": {
                 "Value": 1.3,
                 "Type": "spirit"
@@ -16320,7 +16320,7 @@
         },
         "PulseInterval": 0.5,
         "Radius": {
-            "Value": 12,
+            "Value": 11,
             "Scale": {
                 "Value": 1,
                 "Type": "radius"
@@ -16332,8 +16332,9 @@
                 "Radius": 4
             },
             {
-                "PulseDPS": 50.0,
-                "AbilityCooldown": -40.0
+                "PulseDPS": 40.0,
+                "AbilityCooldown": -40.0,
+                "HealthStealPctHero": 20
             },
             {
                 "AbilityDuration": 4,
@@ -18495,6 +18496,7 @@
                         "Type": "spirit"
                     }
                 },
+                "CardResourceGenPctScale": 8,
                 "ClubSlowPercent": 12
             }
         ]

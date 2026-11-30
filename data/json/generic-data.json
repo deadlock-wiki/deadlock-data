@@ -49,7 +49,7 @@
     "BreakableSpawnTimeDesc": [
         {
             "InitialSpawnTime": 180,
-            "RespawnInterval": 180
+            "RespawnInterval": 165
         },
         {
             "InitialSpawnTime": 300,
@@ -57,11 +57,11 @@
         },
         {
             "InitialSpawnTime": 600,
-            "RespawnInterval": 180
+            "RespawnInterval": 165
         },
         {
             "InitialSpawnTime": 300,
-            "RespawnInterval": 180
+            "RespawnInterval": 165
         }
     ],
     "ColorEnemy": [
@@ -1573,7 +1573,7 @@
     ],
     "ObjectiveParams": {
         "GoldPerOrb": 0,
-        "NearPlayerSplitPct": 25.0,
+        "NearPlayerSplitPct": 40.0,
         "Tier1GoldKill": 1375,
         "Tier1GoldOrbs": 0,
         "Tier2GoldKill": 3675,
@@ -1583,7 +1583,10 @@
         "ShrinesGoldKill": 2000,
         "ShrinesGoldOrbs": 0,
         "PatronPhase1GoldKill": 0,
-        "PatronPhase1GoldOrbs": 0
+        "PatronPhase1GoldOrbs": 0,
+        "TrooperObjectiveDamageBonusStartTime": 600,
+        "TrooperObjectiveDamageBonusEndTime": 1800,
+        "TrooperObjectiveDamageBonusMaxPct": 25
     },
     "OutlineColorEnemy": [
         230,
@@ -1628,6 +1631,34 @@
         "RejuvinatorBuffDuration": 180,
         "RejuvinatorDropHeight": 500,
         "RejuvinatorDropDuration": 7.5,
+        "RejuvinatorDropDurationTrailing": 6.0,
+        "RejuvinatorDropDurationLeading": 9.0,
+        "m_vecRejuvinatorDropStingers": [
+            {
+                "DropDuration": 6.0,
+                "m_eStinger": "EStinger_RejuvinatorDescent_6s"
+            },
+            {
+                "DropDuration": 6.5,
+                "m_eStinger": "EStinger_RejuvinatorDescent_6_5s"
+            },
+            {
+                "DropDuration": 7.0,
+                "m_eStinger": "EStinger_RejuvinatorDescent_7s"
+            },
+            {
+                "DropDuration": 7.5,
+                "m_eStinger": "EStinger_RejuvinatorDescent"
+            },
+            {
+                "DropDuration": 8.0,
+                "m_eStinger": "EStinger_RejuvinatorDescent_8s"
+            },
+            {
+                "DropDuration": 9.0,
+                "m_eStinger": "EStinger_RejuvinatorDescent_9s"
+            }
+        ],
         "RejuvinatorDropCount": 3,
         "RejuvinatorDropSpreadRadius": 1000,
         "RejuvinatorDropWallClearance": 150,
