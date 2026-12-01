@@ -2147,6 +2147,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityDuration": {
             "Value": 5,
             "Scale": {
@@ -6164,6 +6165,13 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": {
+            "Value": 14,
+            "Scale": {
+                "Value": 1,
+                "Type": "charge_cooldown"
+            }
+        },
         "AbilityDuration": {
             "Value": 3.0,
             "Scale": {
@@ -6251,8 +6259,7 @@
                 "GroundFlameDuration": 1
             },
             {
-                "AbilityCharges": 2,
-                "AbilityCooldownBetweenCharge": 14
+                "AbilityCharges": 2
             }
         ]
     },
@@ -8332,6 +8339,13 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": {
+            "Value": 0.1,
+            "Scale": {
+                "Value": 1,
+                "Type": "charge_cooldown"
+            }
+        },
         "AbilityDuration": {
             "Value": 2.5,
             "Scale": {
@@ -8401,7 +8415,6 @@
             },
             {
                 "AbilityCharges": 3,
-                "AbilityCooldownBetweenCharge": 0.1,
                 "LifeDrainPerSecond": {
                     "Value": 0,
                     "Scale": {
@@ -10045,6 +10058,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityDuration": {
             "Value": 16,
             "Scale": [
@@ -10244,6 +10258,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityDuration": {
             "Value": 5,
             "Scale": {
@@ -11196,6 +11211,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityDuration": {
             "Value": 5,
             "Scale": {
@@ -11854,6 +11870,13 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": {
+            "Value": 3,
+            "Scale": {
+                "Value": 1,
+                "Type": "charge_cooldown"
+            }
+        },
         "AbilityPostCastDuration": 0.15,
         "AbilityUnitTargetLimit": 1,
         "BehaviourBits": [
@@ -11936,8 +11959,7 @@
             {
                 "HealAmpReceivePenaltyPercent": -20,
                 "HealAmpRegenPenaltyPercent": -20,
-                "AbilityCharges": 1,
-                "AbilityCooldownBetweenCharge": 3
+                "AbilityCharges": 1
             }
         ]
     },
@@ -13026,6 +13048,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityUnitTargetLimit": 1,
         "AdditionalBounceDetonateTimer": 0.7,
         "ArmorReductionPerStackNonHero": -3,
@@ -13804,6 +13827,13 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": {
+            "Value": 7,
+            "Scale": {
+                "Value": 1,
+                "Type": "charge_cooldown"
+            }
+        },
         "AbilityDuration": {
             "Value": 8,
             "Scale": [
@@ -13855,8 +13885,7 @@
                 "InvisMoveSpeedMod": 7
             },
             {
-                "AbilityCharges": 2,
-                "AbilityCooldownBetweenCharge": 7
+                "AbilityCharges": 2
             },
             {
                 "BulletLifesteal": 50,
@@ -16176,6 +16205,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityUnitTargetLimit": 1,
         "AdditionalTargetRadius": 20,
         "BehaviourBits": [
@@ -18925,6 +18955,13 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": {
+            "Value": 2,
+            "Scale": {
+                "Value": 1,
+                "Type": "charge_cooldown"
+            }
+        },
         "AbilityDuration": {
             "Value": 5.5,
             "Scale": {
@@ -18995,8 +19032,7 @@
                 "DebuffDuration": 2.3
             },
             {
-                "AbilityCharges": 3,
-                "AbilityCooldownBetweenCharge": 2
+                "AbilityCharges": 3
             }
         ]
     },
@@ -19223,6 +19259,13 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": {
+            "Value": 5,
+            "Scale": {
+                "Value": 1,
+                "Type": "charge_cooldown"
+            }
+        },
         "AbilityPostCastDuration": 0.2,
         "AbilityUnitTargetLimit": 10,
         "BehaviourBits": [
@@ -19280,8 +19323,7 @@
             {
                 "AbilityCastRange": 8,
                 "CanGrappleAllyHeroes": 1,
-                "AbilityCharges": 2,
-                "AbilityCooldownBetweenCharge": 5
+                "AbilityCharges": 2
             }
         ]
     },
@@ -26728,6 +26770,7 @@
                 "Type": "cooldown"
             }
         },
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityUnitTargetLimit": 1,
         "BehaviourBits": [
             "BehaviorAllowSelfCast"
@@ -26949,6 +26992,7 @@
         ]
     },
     "yakuza_summon_gangster": {
+        "AbilityCooldownBetweenCharge": -1.0,
         "AbilityUnitTargetLimit": 1,
         "BehaviourBits": null,
         "ChannelMoveSpeed": 1.3,
