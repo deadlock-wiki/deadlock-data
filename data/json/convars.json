@@ -9406,6 +9406,18 @@
         "value": false,
         "description": "Register with the GC for matchmaking"
     },
+    "sv_matchperfstats_netmsgsize_sample_rate": {
+        "value": 0.001,
+        "description": "S2NetMsgSize: a fraction of matches that report every message type, regardless of size (to understand if we need to lower size limits on some types)"
+    },
+    "sv_matchperfstats_netmsgsize_threshold": {
+        "value": 0.5,
+        "description": "S2NetMsgSize: report a client->server message when its size reaches at least this fraction of its declared limit (to understand which messages are approaching or beyond their configured limit)"
+    },
+    "sv_matchperfstats_netmsgsize_unlimited_min_bytes": {
+        "value": 750,
+        "description": "S2NetMsgSize: report a client->server message type that has no declared limit when its largest message reaches this many bytes"
+    },
     "sv_matchperfstats_send_to_steam": {
         "value": true,
         "description": "Set to false to disable sending match perf stats to steam"
@@ -9626,6 +9638,10 @@
     "sv_play_stats_S2MatchPerf_enabled": {
         "value": true,
         "description": "Enable / Disable Play Stat S2MatchPerf."
+    },
+    "sv_play_stats_S2NetMsgSize_enabled": {
+        "value": true,
+        "description": "Enable / Disable Play Stat S2NetMsgSize."
     },
     "sv_play_stats_StatCacheSummary_enabled": {
         "value": true,
