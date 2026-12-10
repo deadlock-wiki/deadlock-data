@@ -1498,8 +1498,143 @@
             ]
         },
         "DamagePositionOffset": 32.0,
+        "ExplosionDamageFromJuggles": 10,
+        "ExplosionDamageVsJuggles": {
+            "pline": [
+                {
+                    "x": 0.0,
+                    "y": 100.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 0.0
+                },
+                {
+                    "x": 10.0,
+                    "y": 100.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 50.0
+                },
+                {
+                    "x": 20.0,
+                    "y": 600.0,
+                    "SlopeIncoming": 50.0,
+                    "SlopeOutgoing": 939.9
+                },
+                {
+                    "x": 30.0,
+                    "y": 9999.0,
+                    "SlopeIncoming": 939.9,
+                    "SlopeOutgoing": 0.0
+                }
+            ],
+            "tangents": [
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                }
+            ],
+            "vDomainMins": [
+                0.0,
+                0.0
+            ],
+            "vDomainMaxs": [
+                30.0,
+                9999.0
+            ]
+        },
+        "ExplosionEdgeDamageFrac": 0.2,
+        "ExplosionFullDamageRadiusFrac": 0.00381,
+        "ExplosionKnockbackVsJuggles": {
+            "pline": [
+                {
+                    "x": 10.0,
+                    "y": 450.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 37.5
+                },
+                {
+                    "x": 30.0,
+                    "y": 1200.0,
+                    "SlopeIncoming": 37.5,
+                    "SlopeOutgoing": 0.0
+                }
+            ],
+            "tangents": [
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                }
+            ],
+            "vDomainMins": [
+                0.0,
+                0.0
+            ],
+            "vDomainMaxs": [
+                30.0,
+                1200.0
+            ]
+        },
+        "ExplosionRadiusVsJuggles": {
+            "pline": [
+                {
+                    "x": 0.0,
+                    "y": 180.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 0.0
+                },
+                {
+                    "x": 3.0,
+                    "y": 180.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 19.259
+                },
+                {
+                    "x": 30.0,
+                    "y": 700.0,
+                    "SlopeIncoming": 19.259,
+                    "SlopeOutgoing": 0.0
+                }
+            ],
+            "tangents": [
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                }
+            ],
+            "vDomainMins": [
+                0.0,
+                0.0
+            ],
+            "vDomainMaxs": [
+                30.0,
+                700.0
+            ]
+        },
         "ForceMult": 6.0,
-        "ForceMultBullet": 12.0,
+        "ForceMultBullet": 2.0,
         "ForceMultPlayer": 4.0,
         "ForceVSCameraPitch": {
             "pline": [
@@ -1576,11 +1711,378 @@
             ]
         },
         "InheritPlayerSpeedMultiplier": 0.00635,
-        "MinPlayerBallTouchForce": 80.0,
+        "JuggleBallRenderAttributesReset": [
+            {
+                "Attribute": "$COLOR",
+                "vColor": [
+                    0.902,
+                    0.106,
+                    0.106
+                ]
+            },
+            {
+                "Attribute": "$COLOR2",
+                "vColor": [
+                    0.0,
+                    0.039,
+                    0.063
+                ]
+            },
+            {
+                "Attribute": "$COLOR3",
+                "vColor": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            }
+        ],
+        "JuggleBallRenderFloatsReset": [
+            {
+                "Attribute": "$FLOAT1",
+                "Value": 9.063
+            }
+        ],
+        "JuggleMinigame": false,
+        "JuggleRaysThresholds": [
+            {
+                "Juggles": 3,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            1.0,
+                            0.812,
+                            0.467
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.075,
+                            0.039,
+                            0.027
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3"
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 9.063
+                    }
+                ]
+            },
+            {
+                "Juggles": 6,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.867,
+                            0.431,
+                            0.259
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.239,
+                            0.063,
+                            0.0
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 6.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 10,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.98,
+                            0.224,
+                            0.224
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.051,
+                            0.0,
+                            0.204
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 4.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 14,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.741,
+                            0.267,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.0,
+                            0.0,
+                            0.31
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 5.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 18,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.141,
+                            0.486,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.004,
+                            0.0,
+                            0.224
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 5.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 22,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.2,
+                            0.2,
+                            0.341
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.533,
+                            0.098,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.761,
+                            0.0,
+                            0.816
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 1.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 26,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.612,
+                            0.718,
+                            0.745
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.0,
+                            0.11,
+                            0.141
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 4.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 28,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.431,
+                            0.643,
+                            0.808
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.0,
+                            0.055,
+                            0.09
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.439,
+                            0.682,
+                            1.0
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 1.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 32,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            1.0,
+                            0.773,
+                            0.09
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.694,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.431,
+                            0.216,
+                            0.0
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 1.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 34,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.314,
+                            1.0,
+                            0.647
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.58,
+                            0.0,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.0,
+                            0.322,
+                            0.42
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 5.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 38,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.584,
+                            0.851,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2"
+                    },
+                    {
+                        "Attribute": "$COLOR3"
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Value": 1.0,
+                        "Attribute": "$FLOAT1"
+                    }
+                ]
+            }
+        ],
+        "JugglesRequiredToBeginJuggleRun": 3,
+        "LateralDamping": 0.5,
+        "MinPlayerBallTouchForce": 40.0,
         "MinPlayerHeavyMeleeForce": 2400.0,
-        "MinPlayerLightMeleeForce": 600.0,
+        "MinPlayerLightMeleeForce": 800.0,
         "Name": "citadel_basketball",
-        "PlayerLightMeleeChipAngle": 60.0,
+        "PlayerLightMeleeChipAngle": 65.0,
         "VPhysicsForceMul": 650.0,
         "fl_MaxExtraGravityScale": 0.9
     },
@@ -1723,6 +2225,141 @@
             ]
         },
         "DamagePositionOffset": 32.0,
+        "ExplosionDamageFromJuggles": 10,
+        "ExplosionDamageVsJuggles": {
+            "pline": [
+                {
+                    "x": 0.0,
+                    "y": 100.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 0.0
+                },
+                {
+                    "x": 10.0,
+                    "y": 100.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 50.0
+                },
+                {
+                    "x": 20.0,
+                    "y": 600.0,
+                    "SlopeIncoming": 50.0,
+                    "SlopeOutgoing": 939.9
+                },
+                {
+                    "x": 30.0,
+                    "y": 9999.0,
+                    "SlopeIncoming": 939.9,
+                    "SlopeOutgoing": 0.0
+                }
+            ],
+            "tangents": [
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                }
+            ],
+            "vDomainMins": [
+                0.0,
+                0.0
+            ],
+            "vDomainMaxs": [
+                30.0,
+                9999.0
+            ]
+        },
+        "ExplosionEdgeDamageFrac": 0.2,
+        "ExplosionFullDamageRadiusFrac": 0.00381,
+        "ExplosionKnockbackVsJuggles": {
+            "pline": [
+                {
+                    "x": 10.0,
+                    "y": 450.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 37.5
+                },
+                {
+                    "x": 30.0,
+                    "y": 1200.0,
+                    "SlopeIncoming": 37.5,
+                    "SlopeOutgoing": 0.0
+                }
+            ],
+            "tangents": [
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                }
+            ],
+            "vDomainMins": [
+                0.0,
+                0.0
+            ],
+            "vDomainMaxs": [
+                30.0,
+                1200.0
+            ]
+        },
+        "ExplosionRadiusVsJuggles": {
+            "pline": [
+                {
+                    "x": 0.0,
+                    "y": 180.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 0.0
+                },
+                {
+                    "x": 3.0,
+                    "y": 180.0,
+                    "SlopeIncoming": 0.0,
+                    "SlopeOutgoing": 19.259
+                },
+                {
+                    "x": 30.0,
+                    "y": 700.0,
+                    "SlopeIncoming": 19.259,
+                    "SlopeOutgoing": 0.0
+                }
+            ],
+            "tangents": [
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                },
+                {
+                    "IncomingTangent": "CURVE_TANGENT_LINEAR",
+                    "OutgoingTangent": "CURVE_TANGENT_LINEAR"
+                }
+            ],
+            "vDomainMins": [
+                0.0,
+                0.0
+            ],
+            "vDomainMaxs": [
+                30.0,
+                700.0
+            ]
+        },
         "ForceMult": 10.0,
         "ForceMultBullet": 30.0,
         "ForceMultPlayer": 5.0,
@@ -1801,6 +2438,372 @@
             ]
         },
         "InheritPlayerSpeedMultiplier": 0.00635,
+        "JuggleBallRenderAttributesReset": [
+            {
+                "Attribute": "$COLOR",
+                "vColor": [
+                    0.902,
+                    0.106,
+                    0.106
+                ]
+            },
+            {
+                "Attribute": "$COLOR2",
+                "vColor": [
+                    0.0,
+                    0.039,
+                    0.063
+                ]
+            },
+            {
+                "Attribute": "$COLOR3",
+                "vColor": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            }
+        ],
+        "JuggleBallRenderFloatsReset": [
+            {
+                "Attribute": "$FLOAT1",
+                "Value": 9.063
+            }
+        ],
+        "JuggleMinigame": true,
+        "JuggleRaysThresholds": [
+            {
+                "Juggles": 3,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            1.0,
+                            0.812,
+                            0.467
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.075,
+                            0.039,
+                            0.027
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3"
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 9.063
+                    }
+                ]
+            },
+            {
+                "Juggles": 6,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.867,
+                            0.431,
+                            0.259
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.239,
+                            0.063,
+                            0.0
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 6.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 10,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.98,
+                            0.224,
+                            0.224
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.051,
+                            0.0,
+                            0.204
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 4.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 14,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.741,
+                            0.267,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.0,
+                            0.0,
+                            0.31
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 5.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 18,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.141,
+                            0.486,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.004,
+                            0.0,
+                            0.224
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 5.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 22,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.2,
+                            0.2,
+                            0.341
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.533,
+                            0.098,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.761,
+                            0.0,
+                            0.816
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 1.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 26,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.612,
+                            0.718,
+                            0.745
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.0,
+                            0.11,
+                            0.141
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 4.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 28,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.431,
+                            0.643,
+                            0.808
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.0,
+                            0.055,
+                            0.09
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.439,
+                            0.682,
+                            1.0
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 1.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 32,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            1.0,
+                            0.773,
+                            0.09
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.694,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.431,
+                            0.216,
+                            0.0
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 1.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 34,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.314,
+                            1.0,
+                            0.647
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2",
+                        "vColor": [
+                            0.58,
+                            0.0,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR3",
+                        "vColor": [
+                            0.0,
+                            0.322,
+                            0.42
+                        ]
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Attribute": "$FLOAT1",
+                        "Value": 5.0
+                    }
+                ]
+            },
+            {
+                "Juggles": 38,
+                "BallRenderAttributes": [
+                    {
+                        "Attribute": "$COLOR",
+                        "vColor": [
+                            0.584,
+                            0.851,
+                            1.0
+                        ]
+                    },
+                    {
+                        "Attribute": "$COLOR2"
+                    },
+                    {
+                        "Attribute": "$COLOR3"
+                    }
+                ],
+                "BallRenderFloats": [
+                    {
+                        "Value": 1.0,
+                        "Attribute": "$FLOAT1"
+                    }
+                ]
+            }
+        ],
+        "JugglesRequiredToBeginJuggleRun": 3,
         "MinPlayerBallTouchForce": 80.0,
         "MinPlayerHeavyMeleeForce": 2400.0,
         "MinPlayerLightMeleeForce": 600.0,

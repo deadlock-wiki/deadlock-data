@@ -1118,7 +1118,6 @@
         "value": 0.4,
         "description": "While spectating or watching a replay, the opacity of viewed character when they are at citadel_camera_fade_near_dist"
     },
-    "citadel_camera_force_tunnel_alpha": -1,
     "citadel_camera_fov": {
         "value": 75,
         "description": "The field of view angle of the camera."
@@ -1355,6 +1354,10 @@
     "citadel_chat_fade_time_extension": 7,
     "citadel_chat_typing_indicator_fade_time": 5,
     "citadel_check_walk_on_skyclip": true,
+    "citadel_christmas_broker_enabled": {
+        "value": false,
+        "description": "Is the Christmas broker enabled?"
+    },
     "citadel_cinematic_intro_duration_npc": {
         "value": 7.5,
         "description": "How long is the cinematic intro applied to npcs (shrine/patron)"
@@ -1444,17 +1447,6 @@
     "citadel_corrupted_item_bonus_variance_worse": {
         "value": 15,
         "description": "Max percent a corrupted item's stat bonuses can roll below their authored values each match."
-    },
-    "citadel_corrupted_item_shop_enabled": false,
-    "citadel_corrupted_item_shop_num_items": 1,
-    "citadel_corrupted_item_shop_restock_interval": {
-        "value": 900,
-        "description": "Seconds between each additional corrupted item allowance after the shop opens. 0 disables restocking."
-    },
-    "citadel_corrupted_item_shop_spawn_time_base": 1800,
-    "citadel_corrupted_item_shop_spawn_time_variance": {
-        "value": 120,
-        "description": "Each corrupted shop opening and restock lands a random number of seconds within +/- this of its scheduled time."
     },
     "citadel_corrupted_items_force_variance": {
         "value": false,
@@ -2055,13 +2047,9 @@
         "value": 0,
         "description": "WIP Allow ball to transfer melee attacks."
     },
-    "citadel_hideout_ball_show_juggle_count": {
-        "value": 0,
-        "description": "WIP Show juggle count on ball."
-    },
-    "citadel_hideout_ball_show_juggle_fx": {
-        "value": 0,
-        "description": "WIP Show fx when hitting apex/landing on floor."
+    "citadel_hideout_ball_juggle_minigame": {
+        "value": 1,
+        "description": "Juggle minigame: counts, popups, telegraph spin, shatter and VO."
     },
     "citadel_hideout_button_interact_distance": 120,
     "citadel_hideout_camera_level_enter": {
@@ -2163,6 +2151,10 @@
         "value": 2,
         "description": "In-world texture resolution scale"
     },
+    "citadel_in_world_item_panel_window_scale": {
+        "value": 2,
+        "description": "In-world item panel layout and texture scale"
+    },
     "citadel_inactive_time_grace_period": {
         "value": 30,
         "description": "How long a player needs to be inactive (i.e. not taking any meaningful actions) before we start putting that time towards their stored inactive time."
@@ -2195,7 +2187,7 @@
         "description": "While true, all items purchased/drafted will be enhanced"
     },
     "citadel_item_rejuvenator_label_offset": 160,
-    "citadel_item_rejuvenator_label_scale": 2,
+    "citadel_item_rejuvenator_label_scale": 3,
     "citadel_item_sell_price_ratio": 0.5,
     "citadel_item_tooltip_show_deltas": false,
     "citadel_item_used_text_height_offset": {
@@ -2519,7 +2511,7 @@
         "value": 0,
         "description": "Tracks the local settings for the new player progress so they can be synchronized with the GC for client authoratative progress"
     },
-    "citadel_new_years_fireworks_epoch_override": 1767243600,
+    "citadel_new_years_fireworks_epoch_override": 1798779600,
     "citadel_new_years_fireworks_force_start": 0,
     "citadel_news_entries_list_request_count": 10,
     "citadel_news_entry_override_latest": 0,
@@ -2983,7 +2975,7 @@
     },
     "citadel_private_lobby_bot_difficulty": 0,
     "citadel_private_lobby_cheats_enabled": false,
-    "citadel_private_lobby_corrupted_item_shop_spawn_minutes": 30,
+    "citadel_private_lobby_christmas_broker_enabled": true,
     "citadel_private_lobby_duplicate_heroes_enabled": false,
     "citadel_private_lobby_is_publicly_visible": false,
     "citadel_private_lobby_randomize_lanes": false,
@@ -3107,6 +3099,10 @@
     "citadel_sat_volume_outline_color": "[200, 200, 200, 255]",
     "citadel_sat_volume_sat_color": "[255, 255, 255, 255]",
     "citadel_scenepanel_use_intermediate_texture": false,
+    "citadel_seasonal_snow": {
+        "value": true,
+        "description": "If enabled, seasonal snow covers the map and falls. See also r_citadel_snow"
+    },
     "citadel_seasonal_thanksgiving": {
         "value": false,
         "description": "If enabled, the Thanksgiving parade floats spawn when the match starts"
@@ -3313,7 +3309,6 @@
     },
     "citadel_show_hidden_public_builds": false,
     "citadel_show_localization_errors": false,
-    "citadel_show_minimap_reveal_indicators": false,
     "citadel_show_modifier_history": {
         "value": false,
         "description": "Turns on/off debug display of modifiers"
@@ -3366,6 +3361,10 @@
     "citadel_slow_air_drag_penalty_scale": {
         "value": 0.5,
         "description": "Fraction of an active movement slow that is also applied as additional air drag"
+    },
+    "citadel_snow_footstep_material_enable": {
+        "value": true,
+        "description": "Override material string/surface property when seasonal snow is on for footsteps on open-sky ground."
     },
     "citadel_snowball_level_override": {
         "value": -1,
@@ -4069,6 +4068,14 @@
         "value": false,
         "description": "Turns on bullet impacts and decals on world from troopers and neutrals shooting"
     },
+    "citadel_xmas_2026_progress_seen": {
+        "value": 0,
+        "description": "The xmas 2026 event_progress last revealed on the xmas 2026 page"
+    },
+    "citadel_xmas_2026_progress_toasted": {
+        "value": 0,
+        "description": "The xmas 2026 event_progress last shown in the hideout progress toast"
+    },
     "citadel_zipline_allow_direction_choice": {
         "value": true,
         "description": "0: Chose direction based solely on camera angle. 1: Chose direction at the moment of attachment, using the player's movement direction."
@@ -4118,6 +4125,10 @@
         "description": "0 = no, 1 = yes, 2 = preview effect"
     },
     "citadel_zipline_show_lane_colors_for_spectators": false,
+    "citadel_zipline_start_spacing": {
+        "value": 150,
+        "description": "Separation distance between teammates that are warped to the same zipline (ex: round start)."
+    },
     "citadel_zipline_targeting_dot": 0.95,
     "citadel_zoomed_in_minimap": {
         "value": false,
@@ -5298,6 +5309,8 @@
     "func_mover_get_speed_override": 0,
     "func_mover_imgui_log_count": 30,
     "func_mover_run_parallel": true,
+    "func_rotator_imgui_graph_seconds": 5,
+    "func_rotator_imgui_log_count": 30,
     "func_rotator_run_parallel": true,
     "fx_drawmetalspark": {
         "value": true,
@@ -5752,6 +5765,10 @@
     "lb_enable_sunlight": {
         "value": true,
         "description": "SceneSystem/LightBinner/Enable Sunlight"
+    },
+    "lb_envmap_baked_texture_array": {
+        "value": true,
+        "description": "Bind the baked environment map array. Turn off for games whose shaders don't use it."
     },
     "lb_low_quality_shader_fade_region_rescale": {
         "value": 0,
@@ -7042,7 +7059,6 @@
     "r_aoproxy_default_light_position_3": "[0, 0, 1]",
     "r_aoproxy_min_dist": 3,
     "r_aoproxy_min_dist_box": 1,
-    "r_arealights": true,
     "r_aspectratio": 0,
     "r_async_shader_compile_notify_frequency": 10,
     "r_bloom_tent_filter_radius": {
@@ -7261,12 +7277,20 @@
         "value": 4,
         "description": "Selection Outline Width"
     },
+    "r_citadel_shader_quality": {
+        "value": 2,
+        "description": "Shader quality: 0 = low, 1 = medium, 2 = high (area lights, cubemaps on rough surfaces)"
+    },
     "r_citadel_shadow_caching": true,
     "r_citadel_shadow_quality": {
         "value": 1,
         "description": "Shadow Quality"
     },
     "r_citadel_shadowdb": 2048,
+    "r_citadel_snow": {
+        "value": -1,
+        "description": "Seasonal snow ( WIP ). -1: as the server says ( citadel_seasonal_snow ), 0: force off, 1: force on"
+    },
     "r_citadel_ssao_quality": 3,
     "r_citadel_sun_shadow_slope_scale_depth_bias": 3.54,
     "r_citadel_upscaling": 4,
@@ -8218,6 +8242,7 @@
         "value": true,
         "description": "Do client side flex animation."
     },
+    "scene_panel_passive_rotate_resume_delay": 3,
     "scene_panel_rotate_drag": 0.19,
     "scene_panel_rotate_frametime_multiplier": 1,
     "scene_panel_rotate_grab_scale": 0.5,
@@ -9594,10 +9619,6 @@
     "sv_play_stats_AbilityActivenessValue_enabled": {
         "value": true,
         "description": "Enable / Disable Play Stat AbilityActivenessValue."
-    },
-    "sv_play_stats_CitadelHitMismatch_enabled": {
-        "value": false,
-        "description": "Enable / Disable Play Stat CitadelHitMismatch."
     },
     "sv_play_stats_CitadelLaneMatchup_enabled": {
         "value": true,
