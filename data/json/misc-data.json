@@ -6,6 +6,7 @@
         "scripts/misc/neutral_camps.vdata_inc",
         "scripts/misc/capture_points.vdata_inc",
         "scripts/misc/triggers.vdata_inc",
+        "scripts/misc/new_years_fireworks.vdata_inc",
         "scripts/misc/seasonal_thanksgiving.vdata_inc"
     ],
     "ammo_permanent_pickup": {
@@ -1241,6 +1242,79 @@
         "MeleeDamageSound": "Tough.Crate.Prop.Impact",
         "LocInteractableString": "#Citadel_Hideout_HeavyCrate"
     },
+    "citadel_breakable_prop_tough_crate_xmaspresent": {
+        "RespawnTime": 180.0,
+        "Health": 1,
+        "BreakOnDodgeTouch": false,
+        "SolidAfterDeath": false,
+        "RenderAfterDeath": false,
+        "DamagedByAbilities": false,
+        "DamagedByMelee": true,
+        "DamagedByBullets": false,
+        "InitialSpawnTime": 180.0,
+        "PowerupDropChance": 100.0,
+        "DamagedBySlide": false,
+        "RollType": "ECitadelRandomRoll_BreakableGoldPickup",
+        "hModel": "models/items/item_crate_tough_christmas.vmdl",
+        "HitSequenceName": "hit_tough_2",
+        "BreakDebrisSpeed": 150.0,
+        "IsMantleable": true,
+        "BreakSound": "Tough.Crate.Break",
+        "SpawnSound": "Wood.Crate.Spawn",
+        "MeleeRejectSound": "Tough.Crate.Reject.Melee",
+        "HeavyMeleeOnly": true,
+        "MeleeHitsToBreak": 1,
+        "HeavyMeleeHitCount": 1,
+        "NoMeleeCleave": true,
+        "PickupChances": {
+            "big_gold_pickup": 1.0
+        },
+        "OutlineRadius": 10.0,
+        "colorOutline": [
+            50,
+            205,
+            50
+        ],
+        "OtherRejectSound": "Tough.Crate.Reject.Other",
+        "MeleeDamageSound": "Tough.Crate.Prop.Impact"
+    },
+    "citadel_breakable_prop_tough_crate_xmaspresent_hideout": {
+        "RespawnTime": 180.0,
+        "Health": 1,
+        "BreakOnDodgeTouch": false,
+        "SolidAfterDeath": false,
+        "RenderAfterDeath": false,
+        "DamagedByAbilities": false,
+        "DamagedByMelee": true,
+        "DamagedByBullets": false,
+        "InitialSpawnTime": 180.0,
+        "PowerupDropChance": 100.0,
+        "DamagedBySlide": false,
+        "RollType": "ECitadelRandomRoll_BreakableGoldPickup",
+        "hModel": "models/items/item_crate_tough_christmas.vmdl",
+        "HitSequenceName": "hit_tough_2",
+        "BreakDebrisSpeed": 150.0,
+        "IsMantleable": true,
+        "BreakSound": "Tough.Crate.Break",
+        "SpawnSound": "Wood.Crate.Spawn",
+        "MeleeRejectSound": "Tough.Crate.Reject.Melee",
+        "HeavyMeleeOnly": true,
+        "MeleeHitsToBreak": 1,
+        "HeavyMeleeHitCount": 1,
+        "NoMeleeCleave": true,
+        "PickupChances": {
+            "big_gold_pickup": 1.0
+        },
+        "OutlineRadius": 10.0,
+        "colorOutline": [
+            50,
+            205,
+            50
+        ],
+        "OtherRejectSound": "Tough.Crate.Reject.Other",
+        "MeleeDamageSound": "Tough.Crate.Prop.Impact",
+        "LocInteractableString": "#Citadel_Hideout_HeavyCrate"
+    },
     "citadel_breakable_prop_vase": {
         "RespawnTime": 180.0,
         "Health": 1,
@@ -1304,10 +1378,12 @@
         "RollType": "ECitadelRandomRoll_BreakableGoldPickup",
         "hModel": "models/props_gameplay/item_container_breakable/xmas_giftbox.vmdl",
         "IsMantleable": true,
-        "BreakSound": "Present.Smash_Large",
+        "BreakSound": "Present.Break",
         "_editor": {
             "folder_name": "Christmas"
-        }
+        },
+        "SpawnSound": "Present.Spawn",
+        "MeleeDamageSound": "Present.Prop.Impact"
     },
     "citadel_breakable_prop_xmaspresent02": {
         "RespawnTime": 180.0,
@@ -1327,10 +1403,12 @@
         "RollType": "ECitadelRandomRoll_BreakableGoldPickup",
         "hModel": "models/props_gameplay/item_container_breakable/xmas_giftbox02.vmdl",
         "IsMantleable": true,
-        "BreakSound": "Present.Smash_Large",
+        "BreakSound": "Present.Break",
         "_editor": {
             "folder_name": "Christmas"
-        }
+        },
+        "SpawnSound": "Present.Spawn",
+        "MeleeDamageSound": "Present.Prop.Impact"
     },
     "citadel_breakable_prop_xmaspresent03": {
         "RespawnTime": 180.0,
@@ -1350,10 +1428,12 @@
         "RollType": "ECitadelRandomRoll_BreakableGoldPickup",
         "hModel": "models/props_gameplay/item_container_breakable/xmas_giftbox03.vmdl",
         "IsMantleable": true,
-        "BreakSound": "Present.Smash_Large",
+        "BreakSound": "Present.Break",
         "_editor": {
             "folder_name": "Christmas"
-        }
+        },
+        "SpawnSound": "Present.Spawn",
+        "MeleeDamageSound": "Present.Prop.Impact"
     },
     "citadel_breakable_sake_barrel": {
         "RespawnTime": 180.0,
@@ -1689,6 +1769,12 @@
         "KothContestedLoopSound": "Koth.Zone.Contested.Lp",
         "KothCaptureStartAnnounce": "Koth.Zone.Capture.Start.Announcement",
         "KothContestedSound": "Koth.Zone.Contested"
+    },
+    "citadel_new_years_fireworks": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 20,
+        "FireworkIntervalMin": 2.0,
+        "FireworkIntervalMax": 6.0
     },
     "citadel_pickup_floating_apple": {
         "Pickup": "floating_apple_pickup"
@@ -3600,6 +3686,375 @@
         "InitialSpawnDelayInSeconds": 0,
         "SpawnIntervalInSeconds": 30,
         "NeutralType": "NEUTRAL_NPC_WEAK"
+    },
+    "new_years_fireworks_chinatown_lower_random": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 85,
+        "FireworkIntervalMin": 1.5,
+        "FireworkIntervalMax": 3.5,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_16.vpcf",
+                "PreviewParticleEffectConfig": "green"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_swim.vpcf",
+                "PreviewParticleEffectConfig": "orange"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_swim.vpcf",
+                "PreviewParticleEffectConfig": "green"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_random_burst.vpcf",
+                "PreviewParticleEffectConfig": "orange"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_4.vpcf",
+                "PreviewParticleEffectConfig": "purple"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_random_burst.vpcf",
+                "PreviewParticleEffectConfig": "yellow"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_swim.vpcf",
+                "PreviewParticleEffectConfig": "red"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_4.vpcf",
+                "PreviewParticleEffectConfig": "green"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_4.vpcf",
+                "PreviewParticleEffectConfig": "orange"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_4.vpcf",
+                "PreviewParticleEffectConfig": "red"
+            }
+        ]
+    },
+    "new_years_fireworks_chinatown_random": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 85,
+        "FireworkIntervalMin": 3.0,
+        "FireworkIntervalMax": 8.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_teal.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_yellow_orange.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/2026/fireworks_chinatown_random_burst.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_choreo_chinatown": {
+        "UseChoreography": true,
+        "unShowDurationSeconds": 20,
+        "FireworkIntervalMin": 2.0,
+        "FireworkIntervalMax": 6.0,
+        "Choreography": [
+            {
+                "Time": 85.0,
+                "Particle": "",
+                "AnimationTarget": "422_fireworks_chinatown_anim",
+                "AnimationName": "choreo_anim"
+            },
+            {
+                "Time": 86.0,
+                "AnimationTarget": "422_fireworks_chinatown_anim1",
+                "AnimationName": "choreo_anim"
+            },
+            {
+                "Time": 87.0,
+                "AnimationTarget": "422_fireworks_chinatown_anim2",
+                "AnimationName": "choreo_anim"
+            },
+            {
+                "Time": 105.0,
+                "AnimationName": "firecracker_anim",
+                "AnimationTarget": "422_fireworks_chinatown_firecracker"
+            },
+            {
+                "AnimationTarget": "422_fireworks_chinatown_firecracker1",
+                "AnimationName": "firecracker_anim",
+                "Time": 105.0
+            },
+            {
+                "AnimationTarget": "422_fireworks_chinatown_firecracker2",
+                "AnimationName": "firecracker_anim",
+                "Time": 105.0
+            },
+            {
+                "AnimationTarget": "fireworks_chinatown_firecracker3",
+                "AnimationName": "firecracker_anim",
+                "Time": 105.0
+            },
+            {
+                "Time": 110.0,
+                "AnimationTarget": "fireworks_chinatown_anim",
+                "AnimationName": "finale_anim"
+            },
+            {
+                "AnimationTarget": "422_fireworks_chinatown_anim1",
+                "Time": 110.0,
+                "AnimationName": "finale_anim"
+            },
+            {
+                "AnimationTarget": "422_fireworks_chinatown_anim2",
+                "AnimationName": "finale_anim",
+                "PreviewParticleEffectConfig": "",
+                "Time": 110.0
+            }
+        ]
+    },
+    "new_years_fireworks_choreo_example": {
+        "UseChoreography": true,
+        "unShowDurationSeconds": 20,
+        "FireworkIntervalMin": 2.0,
+        "FireworkIntervalMax": 6.0,
+        "Choreography": [
+            {
+                "Time": 0.0,
+                "Particle": "particles/event/winter/fireworks_teal.vpcf"
+            },
+            {
+                "Time": 1.5,
+                "Particle": "particles/event/winter/fireworks_yellow_orange.vpcf"
+            },
+            {
+                "Time": 1.5,
+                "Particle": "particles/event/winter/fireworks_shockwave_blue.vpcf"
+            },
+            {
+                "Time": 4.0,
+                "Particle": "particles/event/winter/fireworks_rainbow_finale.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_empty": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 20,
+        "FireworkIntervalMin": 2.0,
+        "FireworkIntervalMax": 6.0
+    },
+    "new_years_fireworks_random": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 100,
+        "FireworkIntervalMin": 8.0,
+        "FireworkIntervalMax": 12.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_teal.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_yellow_orange.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_fish_yellow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_orange_green.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_blue.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_random_105": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 105,
+        "FireworkIntervalMin": 8.0,
+        "FireworkIntervalMax": 12.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_teal.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_yellow_orange.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_fish_yellow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_orange_green.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_blue.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_random_bigboy": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 20,
+        "FireworkIntervalMin": 4.0,
+        "FireworkIntervalMax": 6.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf",
+                "PreviewParticleEffectConfig": "yellow"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf",
+                "PreviewParticleEffectConfig": "orange"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf",
+                "PreviewParticleEffectConfig": "green"
+            }
+        ]
+    },
+    "new_years_fireworks_random_finale": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 27,
+        "FireworkIntervalMin": 5.0,
+        "FireworkIntervalMax": 8.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf",
+                "PreviewParticleEffectConfig": "yellow"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf",
+                "PreviewParticleEffectConfig": "yellow"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow_finale.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf",
+                "PreviewParticleEffectConfig": "yellow"
+            }
+        ]
+    },
+    "new_years_fireworks_random_hideout_110": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 110,
+        "FireworkIntervalMin": 5.0,
+        "FireworkIntervalMax": 10.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_teal.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_yellow_orange.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_fish_yellow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_orange_green.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_blue.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_random_hideout_80": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 80,
+        "FireworkIntervalMin": 8.0,
+        "FireworkIntervalMax": 10.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_teal.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_yellow_orange.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_fish_yellow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_orange_green.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_shockwave_blue.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rocket_face.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_random_hideout_finale": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 30,
+        "FireworkIntervalMin": 4.0,
+        "FireworkIntervalMax": 6.0,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow_finale.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_bigboy.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_rainbow_finale.vpcf"
+            }
+        ]
+    },
+    "new_years_fireworks_random_sphere_burst": {
+        "UseChoreography": false,
+        "unShowDurationSeconds": 16,
+        "FireworkIntervalMin": 0.5,
+        "FireworkIntervalMax": 1.25,
+        "RandomParticles": [
+            {
+                "Particle": "particles/event/winter/fireworks_sphere.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_sphere.vpcf"
+            },
+            {
+                "Particle": "particles/event/winter/fireworks_burst.vpcf"
+            }
+        ]
     },
     "pickup_artist_drawing_assassin": {
         "PickupRadius": {
