@@ -577,7 +577,8 @@
         "PropertyUpgrades": {
             "BulletResist": 5,
             "TechResist": 5,
-            "AbilityCooldown": -10
+            "AbilityCooldown": -10,
+            "ImbuedCooldownMultiplier": -50
         },
         "CorruptedUpgrades": {
             "BulletResist": 15,
@@ -1957,7 +1958,7 @@
         "IsDisabled": false,
         "StreetBrawl": true,
         "IsImbue": false,
-        "AbilityCooldown": 30,
+        "AbilityCooldown": 40,
         "AbilityUnitTargetLimit": 1,
         "AbilityCooldownBetweenCharge": -1.0,
         "ChannelMoveSpeed": -1,
@@ -1968,7 +1969,7 @@
         "StaminaCooldownReduction": 100,
         "BuffMoveSpeedBonus": "5m",
         "PropertyUpgrades": {
-            "AbilityCooldown": -20,
+            "AbilityCooldown": -10,
             "BuffDuration": 2,
             "MinHeal": 200
         }
@@ -3160,7 +3161,7 @@
         "IsDisabled": false,
         "StreetBrawl": true,
         "IsImbue": false,
-        "AbilityCooldown": 2.5,
+        "AbilityCooldown": 3,
         "AbilityUnitTargetLimit": 1,
         "AbilityCooldownBetweenCharge": -1.0,
         "ChannelMoveSpeed": -1,
@@ -3187,7 +3188,7 @@
     },
     "upgrade_electric_slippers": {
         "Name": "Electric Slippers",
-        "Description": "When sliding, evade bullets, gain fire rate and deal damage to enemies around you. <span class=\"diminish\"><br><br>Cooldown is per target.</span>",
+        "Description": "Allow <span class=\"highlight\">sliding up hills</span>. When sliding, <span class=\"highlight\">evade bullets</span>, gain <span class=\"highlight\">fire rate</span> and <span class=\"highlight\">deal spirit damage to enemies around you</span>. <span class=\"diminish\"><br><br>Cooldown is per target.</span>",
         "Cost": 9999,
         "Tier": 5,
         "Activation": "Passive",
@@ -3846,8 +3847,8 @@
         "SkipFrames": 6,
         "OutgoingDamagePenaltyPercent": -25,
         "PropertyUpgrades": {
-            "AbilityCooldown": -40,
-            "AbilityDuration": 0.25
+            "AbilityDuration": 0.75,
+            "AbilityCooldown": -20
         },
         "CorruptedUpgrades": {
             "SkipFrames": 2,
@@ -3918,8 +3919,8 @@
         "BulletArmorReduction": -13,
         "PropertyUpgrades": {
             "BonusHealth": 175,
-            "BulletArmorReduction": -7,
-            "AbilityCooldown": -8
+            "BulletArmorReduction": -15,
+            "AbilityDuration": 2
         },
         "CorruptedUpgrades": {
             "AbilityCooldown": -4,
@@ -4553,7 +4554,7 @@
     },
     "upgrade_icarus_wings": {
         "Name": "Seraphim Wings",
-        "Description": "When Airborne, You deal more damage and take reduced damage. Allows <span class=\"highlight\">unlimited</span> Air Dash and Jumping.",
+        "Description": "When Airborne, you deal more damage. Allows <span class=\"highlight\">unlimited</span> Air Dash and Jumping.",
         "Cost": 9999,
         "Tier": 5,
         "Activation": "Passive",
@@ -4569,14 +4570,12 @@
         "AbilityCooldownBetweenCharge": -1.0,
         "ChannelMoveSpeed": -1,
         "AirBonusDamageGiven": 40,
-        "AirBonusDamageTaken": -40,
         "StaminaCooldownReduction": 120,
         "GravityScale": -70,
         "AirControlPercent": 100,
         "AirControlAccelPercent": 50,
         "PropertyUpgrades": {
             "AirBonusDamageGiven": 10,
-            "AirBonusDamageTaken": -10,
             "StaminaCooldownReduction": 30
         }
     },
@@ -6486,8 +6485,7 @@
         "PropertyUpgrades": {
             "TechRadiusMultiplier": 20,
             "TechRangeMultiplier": 20,
-            "HealPercentAmount": 15,
-            "AbilityCooldown": -45
+            "HealPercentAmount": 30
         },
         "CorruptedUpgrades": {
             "BonusSprintSpeed": "2.25m",
@@ -6924,7 +6922,7 @@
     },
     "upgrade_shadow_strike": {
         "Name": "Shadow Strike",
-        "Description": "Go <span class=\"highlight\">Invisible</span> on <span class=\"highlight\">Stamina use</span> with no detection range. Doing a <span class=\"highlight\">melee attack</span> while invisible will cause you to <span class=\"highlight\">steal bullet and spirit resistance</span> from them and deal <span class=\"highlight\">damage over time</span>.",
+        "Description": "Go <span class=\"highlight\">invisible</span> on <span class=\"highlight\">Stamina use</span> with no detection range. <br><br>Your next <span class=\"highlight\">melee attack</span> will cause you to <span class=\"highlight\">steal bullet and spirit resistance</span> and deal <span class=\"highlight\">damage over time</span>.",
         "Cost": 9999,
         "Tier": 5,
         "Activation": "Passive",
