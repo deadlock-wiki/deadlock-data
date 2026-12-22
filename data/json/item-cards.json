@@ -21671,6 +21671,5828 @@
             }
         }
     },
+    "upgrade_hand_warmers": {
+        "Key": "upgrade_hand_warmers",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_hand_warmers_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "WarmedUpFireRate",
+                    "Value": 25,
+                    "Type": "fire_rate",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "FireRateWarmUpTime",
+                    "Value": 2
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "FireRateCoolDownTime": {
+                "Key": "FireRateCoolDownTime",
+                "Value": 1.5
+            },
+            "FireRateSlowResistance": {
+                "Key": "FireRateSlowResistance",
+                "Value": 100
+            }
+        }
+    },
+    "upgrade_icicle_rounds": {
+        "Key": "upgrade_icicle_rounds",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusBulletSpeedPercent",
+                    "Value": 50,
+                    "Type": "bullet_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 12,
+                    "Type": "bullet_damage"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_icicle_rounds_desc",
+            "Cooldown": 5,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "ProcBonusMagicDamage",
+                    "Value": 75,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 25,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "SlowDuration",
+                    "Value": 2,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "ProcChance": {
+                "Key": "ProcChance",
+                "Value": 100
+            }
+        }
+    },
+    "upgrade_stocking_stuffer": {
+        "Key": "upgrade_stocking_stuffer",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusClipSizePercent",
+                    "Value": 40
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 100,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_stocking_stuffer_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "StuffedRoundWeaponDamage",
+                    "Value": 50,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "MaxStuffedAmmoPercent",
+                    "Value": 100
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "StuffedAmmoPerTrooperKill",
+                    "Value": 3
+                },
+                {
+                    "Key": "StuffedAmmoPerHeroKill",
+                    "Value": 10
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_christmas_cracker": {
+        "Key": "upgrade_christmas_cracker",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_christmas_cracker_desc",
+            "Cooldown": 12,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "ProcBonusMagicDamage",
+                    "Value": 125,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "PopFireRate",
+                    "Value": 25,
+                    "Type": "fire_rate",
+                    "LocTokenOverride": "BonusFireRate"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "PullWindow",
+                    "Value": 2,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BuffDuration",
+                    "Value": 4,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_sleigh_bell": {
+        "Key": "upgrade_sleigh_bell",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusBulletSpeedPercent",
+                    "Value": 50,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "BonusAttackRangePercent",
+                    "Value": 5,
+                    "Type": "distance"
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 10,
+                    "Type": "bullet_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_sleigh_bell_desc",
+            "Cooldown": 8,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "MoveDamagePerMeter",
+                    "Value": 5,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "MarkDuration",
+                    "Value": 8,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "HeadshotsToRing",
+                    "Value": 3
+                },
+                {
+                    "Key": "HeadshotWindow",
+                    "Value": 8,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BellRingTime",
+                    "Value": 3,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_snowblind": {
+        "Key": "upgrade_snowblind",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 100,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_snowblind_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "ProcBonusMagicDamage",
+                    "Value": 100,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "WhiteoutDuration",
+                    "Value": 2,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 30,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "GroundDashReductionPercent",
+                    "Value": -30,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "ImmunityDuration",
+                    "Value": 14,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_boxing_day": {
+        "Key": "upgrade_boxing_day",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "MeleeResistPercent",
+                    "Value": 30
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_boxing_day_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SoulsStolen",
+                    "Value": 100,
+                    "Type": "souls"
+                },
+                {
+                    "Key": "PresentMeleeDamagePercent",
+                    "Value": 5,
+                    "Type": "melee_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "PresentLifetime",
+                    "Value": 30,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "KnockbackSpeed": {
+                "Key": "KnockbackSpeed",
+                "Value": "1m"
+            },
+            "KnockbackLift": {
+                "Key": "KnockbackLift",
+                "Value": "6m"
+            },
+            "PresentThrowDistance": {
+                "Key": "PresentThrowDistance",
+                "Value": "2.5m"
+            },
+            "PresentThrowLift": {
+                "Key": "PresentThrowLift",
+                "Value": "10m"
+            }
+        }
+    },
+    "upgrade_yule_log": {
+        "Key": "upgrade_yule_log",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Weapon",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 15,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 6,
+                    "Type": "bullet_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_yule_log_desc",
+            "Cooldown": 30,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusFireRate",
+                    "Value": 25,
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BulletLifestealPercent",
+                    "Value": 40,
+                    "Type": "healing",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "SlowResistancePercent",
+                    "Value": 40,
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "20m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 18,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_snow_shovel": {
+        "Key": "upgrade_snow_shovel",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusMeleeDamagePercent",
+                    "Value": 10,
+                    "Type": "melee_damage"
+                },
+                {
+                    "Key": "MeleeResistPercent",
+                    "Value": 25
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_snow_shovel_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SnowDamagePercent",
+                    "Value": 70,
+                    "Type": "melee_damage"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 30,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "GroundDashReductionPercent",
+                    "Value": -20,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "SnowRange",
+                    "Value": "14m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "SlowDuration",
+                    "Value": 2.5,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "SnowConeAngle": {
+                "Key": "SnowConeAngle",
+                "Value": 60
+            }
+        }
+    },
+    "upgrade_naughty_list": {
+        "Key": "upgrade_naughty_list",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 150,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_naughty_list_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "NaughtyWeaponDamage",
+                    "Value": 80,
+                    "Type": "bullet_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "NaughtyBulletLifesteal",
+                    "Value": 30,
+                    "Type": "healing",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BonusSouls",
+                    "Value": 600,
+                    "Type": "souls"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "NaughtyListDuration",
+                    "Value": 180,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "Radius",
+                    "Value": "40m",
+                    "Type": "distance"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_new_years_countdown": {
+        "Key": "upgrade_new_years_countdown",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 175,
+                    "Type": "health"
+                },
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 18,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "BonusBulletSpeedPercent",
+                    "Value": 50,
+                    "Type": "bullet_damage"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_new_years_countdown_desc",
+            "Cooldown": 1,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "CountMaxHealthDamage",
+                    "Value": 2,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "FireworksMaxHealthDamage",
+                    "Value": 10,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "CountdownStart",
+                    "Value": 10
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 50,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "StunDuration",
+                    "Value": 1.5,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SlowDuration",
+                    "Value": 1,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "ExplosionRadius",
+                    "Value": "12m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "CountdownDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "FireworksShowDuration": {
+                "Key": "FireworksShowDuration",
+                "Value": 6
+            }
+        }
+    },
+    "upgrade_two_turtle_doves": {
+        "Key": "upgrade_two_turtle_doves",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusAttackRangePercent",
+                    "Value": 5,
+                    "Type": "distance"
+                },
+                {
+                    "Key": "BonusClipSizePercent",
+                    "Value": 25
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_two_turtle_doves_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DoveDamagePercent",
+                    "Value": 40,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 25,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "SlowDuration",
+                    "Value": 2,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "DoveSeekAngle",
+                    "Value": 46
+                },
+                {
+                    "Key": "AltFireRatePercent",
+                    "Value": -40,
+                    "Type": "fire_rate"
+                },
+                {
+                    "Key": "AltFireShotDamagePercent",
+                    "Value": 50,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "AltFireAmmoMultiplier",
+                    "Value": 2
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "DoveSpreadAngle": {
+                "Key": "DoveSpreadAngle",
+                "Value": 1.5
+            },
+            "DoveSeekHalfWidth": {
+                "Key": "DoveSeekHalfWidth",
+                "Value": "1m"
+            }
+        }
+    },
+    "upgrade_nutcracker": {
+        "Key": "upgrade_nutcracker",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": true,
+        "Info1": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_nutcracker_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "OnHitBulletDamagePercent",
+                    "Value": 100,
+                    "Type": "bullet_damage"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TechPowerPerWeaponDamage": {
+                "Key": "TechPowerPerWeaponDamage",
+                "Value": 1,
+                "Type": "tech_damage"
+            }
+        }
+    },
+    "upgrade_scrooges_ledger": {
+        "Key": "upgrade_scrooges_ledger",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusClipSizePercent",
+                    "Value": 50
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 11,
+                    "Type": "bullet_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_scrooges_ledger_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "IncomeStealPercent",
+                    "Value": 15,
+                    "Type": "souls"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BulletArmorReduction",
+                    "Value": -10,
+                    "Type": "bullet_armor_down",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "LedgerDuration",
+                    "Value": 240,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BuildUpPerShot",
+                    "Value": 3
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "BuildUpDuration": {
+                "Key": "BuildUpDuration",
+                "Value": 5,
+                "Type": "duration"
+            }
+        }
+    },
+    "upgrade_secret_santa": {
+        "Key": "upgrade_secret_santa",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_secret_santa_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SecretSantaWeaponDamage",
+                    "Value": 30,
+                    "Type": "bullet_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_deep_freeze_rounds": {
+        "Key": "upgrade_deep_freeze_rounds",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 25,
+                    "Type": "bullet_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BonusFireRate",
+                    "Value": 15
+                },
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 7,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_deep_freeze_rounds_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "FreezeDuration",
+                    "Value": 1,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 30,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "SlowDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "ImmunityDuration",
+                    "Value": 14,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BuildUpPerShot",
+                    "Value": 1.82
+                },
+                {
+                    "Key": "ColdBuildUpBonusPercent",
+                    "Value": 25
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "BuildUpDuration": {
+                "Key": "BuildUpDuration",
+                "Value": 5,
+                "Type": "duration"
+            }
+        }
+    },
+    "upgrade_popgun": {
+        "Key": "upgrade_popgun",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Weapon",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BulletResist",
+                    "Value": 14,
+                    "Type": "bullet_armor_up"
+                },
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "1m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "GravityScale",
+                    "Value": -25,
+                    "Type": "move_speed"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_popgun_desc",
+            "Cooldown": 4,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BlastDamagePercent",
+                    "Value": 250,
+                    "Type": "bullet_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BlastRange",
+                    "Value": "13m",
+                    "Type": "distance"
+                }
+            ]
+        },
+        "Info3": {
+            "Type": "Active",
+            "DescKey": "#upgrade_popgun_launch_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "AirControlPercent",
+                    "Value": 100,
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "AirControlAccelPercent",
+                    "Value": 100,
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "AirControlDuration",
+                    "Value": 4,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "PelletCount": {
+                "Key": "PelletCount",
+                "Value": 12
+            },
+            "BlastSpreadAngle": {
+                "Key": "BlastSpreadAngle",
+                "Value": 12
+            },
+            "KnockbackSpeed": {
+                "Key": "KnockbackSpeed",
+                "Value": "20m"
+            },
+            "KnockbackLift": {
+                "Key": "KnockbackLift",
+                "Value": "8m"
+            },
+            "SelfLaunchSpeed": {
+                "Key": "SelfLaunchSpeed",
+                "Value": "22m"
+            },
+            "SelfLaunchRange": {
+                "Key": "SelfLaunchRange",
+                "Value": "5m"
+            },
+            "SelfLaunchMinPitch": {
+                "Key": "SelfLaunchMinPitch",
+                "Value": 40
+            },
+            "AirKickbackSpeed": {
+                "Key": "AirKickbackSpeed",
+                "Value": "12m"
+            }
+        }
+    },
+    "upgrade_candy_cane_hook": {
+        "Key": "upgrade_candy_cane_hook",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Weapon",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 15,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 8,
+                    "Type": "bullet_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_candy_cane_hook_desc",
+            "Cooldown": 20,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DamageHeavyMelee",
+                    "Value": 0.0,
+                    "Scale": {
+                        "Value": 1.5,
+                        "Type": "heavy_melee"
+                    },
+                    "Type": "melee_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "45m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_to_all_a_good_night": {
+        "Key": "upgrade_to_all_a_good_night",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Weapon",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "Hero"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "InnateBulletResist",
+                    "Value": 10,
+                    "Type": "bullet_armor_up",
+                    "LocTokenOverride": "BulletResist"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_to_all_a_good_night_desc",
+            "Cooldown": 75,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusFireRate",
+                    "Value": 60,
+                    "Type": "fire_rate",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "5m",
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "CheerCooldownReduction",
+                    "Value": 20,
+                    "Type": "cooldown"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "30m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 7,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info3": {
+            "Type": "Active",
+            "DescKey": "#upgrade_to_all_a_good_night_sleep_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BulletResist",
+                    "Value": 50,
+                    "Type": "bullet_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "TechResist",
+                    "Value": 50,
+                    "Type": "tech_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "SleepDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_snow_boots": {
+        "Key": "upgrade_snow_boots",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 15,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SlowResistancePercent",
+                    "Value": 60,
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "IceTractionPercent",
+                    "Value": 75,
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 3,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_snow_boots_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "DisplacementResistance",
+                    "Value": 70,
+                    "Type": "distance"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_charity_kettle": {
+        "Key": "upgrade_charity_kettle",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 125,
+                    "Type": "health"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 3,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_charity_kettle_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DonationPercent",
+                    "Value": 15,
+                    "Type": "souls_penalty"
+                },
+                {
+                    "Key": "HealthPerDonation",
+                    "Value": 50,
+                    "Type": "health"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "MinimumDonation",
+                    "Value": 500
+                },
+                {
+                    "Key": "DonationMatchPercent",
+                    "Value": 100
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_no_peeking": {
+        "Key": "upgrade_no_peeking",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusSprintSpeed",
+                    "Value": "2m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "OutOfCombatHealthRegen",
+                    "Value": 4,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_no_peeking_desc",
+            "Cooldown": 100,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "PresentClaimTime",
+                    "Value": 120,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "ZoneRadius",
+                    "Value": "20m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "HideTime",
+                    "Value": 2,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "PresentBuffCopies": {
+                "Key": "PresentBuffCopies",
+                "Value": 2
+            },
+            "HidingAllowance": {
+                "Key": "HidingAllowance",
+                "Value": "8m"
+            },
+            "MinZoneDistance": {
+                "Key": "MinZoneDistance",
+                "Value": "50m"
+            },
+            "MinObjectiveDistance": {
+                "Key": "MinObjectiveDistance",
+                "Value": "30m"
+            }
+        }
+    },
+    "upgrade_christmas_morning": {
+        "Key": "upgrade_christmas_morning",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusSprintSpeed",
+                    "Value": "4m",
+                    "Type": "move_speed"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_christmas_morning_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "HealAmount",
+                    "Value": 40.0,
+                    "Scale": {
+                        "Value": 0.75,
+                        "Type": "power_increase"
+                    },
+                    "Type": "healing"
+                },
+                {
+                    "Key": "BreakableDropChance",
+                    "Value": 30
+                },
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "3m",
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "MovementSpeedBonusDuration",
+                    "Value": 4,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_spiked_eggnog": {
+        "Key": "upgrade_spiked_eggnog",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 150,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_spiked_eggnog_desc",
+            "Cooldown": 20.0,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BulletResist",
+                    "Value": 35,
+                    "Type": "bullet_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "TechResist",
+                    "Value": 35,
+                    "Type": "tech_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 35,
+                    "Type": "healing",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "2m",
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "AccuracyPenalty",
+                    "Value": -60,
+                    "Type": "fire_rate",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "StumbleDuration",
+                    "Value": 0.75,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_return_to_sender": {
+        "Key": "upgrade_return_to_sender",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 175,
+                    "Type": "health"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 4,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_return_to_sender_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "ReflectDamagePercent",
+                    "Value": 80,
+                    "Type": "bullet_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "ParryHoldTime",
+                    "Value": 1.75,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "ReflectDamageBonus": {
+                "Key": "ReflectDamageBonus",
+                "Value": -20
+            }
+        }
+    },
+    "upgrade_warm_mittens": {
+        "Key": "upgrade_warm_mittens",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "MeleeDistanceScale",
+                    "Value": 40
+                },
+                {
+                    "Key": "BonusMeleeDamagePercent",
+                    "Value": 10,
+                    "Type": "melee_damage"
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 20,
+                    "Type": "bullet_armor_up"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 10,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_warm_mittens_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "AllyBarrier",
+                    "Value": 400.0,
+                    "Scale": {
+                        "Value": 4.0,
+                        "Type": "power_increase"
+                    },
+                    "Type": "combat_barrier",
+                    "LocTokenOverride": "CombatBarrier"
+                },
+                {
+                    "Key": "AllyFireRate",
+                    "Value": 20,
+                    "Type": "fire_rate",
+                    "LocTokenOverride": "BonusFireRate"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BuffDuration",
+                    "Value": 12,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "HeavyMeleeBonusPercent",
+                    "Value": 50,
+                    "Type": "melee_damage"
+                },
+                {
+                    "Key": "AllyCooldown",
+                    "Value": 15,
+                    "Type": "cooldown"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "HeavyPushSpeed": {
+                "Key": "HeavyPushSpeed",
+                "Value": 600
+            },
+            "HeavyPushLift": {
+                "Key": "HeavyPushLift",
+                "Value": 200
+            }
+        }
+    },
+    "upgrade_static_sweater": {
+        "Key": "upgrade_static_sweater",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 175,
+                    "Type": "health"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 14,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_static_sweater_desc",
+            "Cooldown": 12.0,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "ProcDamage",
+                    "Value": 200,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "DisarmDuration",
+                    "Value": 2.5,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "DamageThreshold",
+                    "Value": 350,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "DamageWindow",
+                    "Value": 2.5,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_christmas_miracle": {
+        "Key": "upgrade_christmas_miracle",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_christmas_miracle_desc",
+            "Cooldown": 90.0,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "MaxHealthRestorePercent",
+                    "Value": 15,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "DeathImmunityDuration",
+                    "Value": 2,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_christmas_truce": {
+        "Key": "upgrade_christmas_truce",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BulletResist",
+                    "Value": 10,
+                    "Type": "bullet_armor_up"
+                },
+                {
+                    "Key": "TechResist",
+                    "Value": 10,
+                    "Type": "tech_armor_up"
+                },
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_christmas_truce_desc",
+            "Cooldown": 150,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 5,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_ghost_of_christmas_past": {
+        "Key": "upgrade_ghost_of_christmas_past",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 200,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_ghost_of_christmas_past_desc",
+            "Cooldown": 60,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "RewindTime",
+                    "Value": 4,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_long_winters_nap": {
+        "Key": "upgrade_long_winters_nap",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 450,
+                    "Type": "health"
+                },
+                {
+                    "Key": "HealReductionResistPercent",
+                    "Value": 40,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_long_winters_nap_desc",
+            "Cooldown": 60,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DamageReduction",
+                    "Value": 65,
+                    "Type": "bullet_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "WakeHealPercent",
+                    "Value": 40,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "NapCooldownReduction",
+                    "Value": 12,
+                    "Type": "cooldown"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "EnemyCheckRadius",
+                    "Value": "40m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SnoozeDuration",
+                    "Value": 2,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SnoozeBonusHealPercent",
+                    "Value": 30,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_ugly_sweater": {
+        "Key": "upgrade_ugly_sweater",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 500,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_ugly_sweater_desc",
+            "Cooldown": 70,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BuffBulletResist",
+                    "Value": 65,
+                    "Type": "bullet_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BuffTechResist",
+                    "Value": 65,
+                    "Type": "tech_armor_up",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "15m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "MoveSpeedMax",
+                    "Value": "2m",
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 2.4,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_dash_away_all": {
+        "Key": "upgrade_dash_away_all",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechResist",
+                    "Value": 10,
+                    "Type": "tech_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_dash_away_all_desc",
+            "Cooldown": 35,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DashSpeedPercent",
+                    "Value": 25,
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "15m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 5,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_home_for_christmas": {
+        "Key": "upgrade_home_for_christmas",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "ZipLineSpeedPercent",
+                    "Value": 30,
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 8,
+                    "Type": "bullet_armor_up"
+                },
+                {
+                    "Key": "TechResist",
+                    "Value": 8,
+                    "Type": "tech_armor_up"
+                },
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 8,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_home_for_christmas_desc",
+            "Cooldown": 50.0,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "AbilityChannelTime",
+                    "Value": 4,
+                    "Type": "cast"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            }
+        }
+    },
+    "upgrade_snow_angel": {
+        "Key": "upgrade_snow_angel",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "RespawnTime",
+                    "Value": -15,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "TechResist",
+                    "Value": 18,
+                    "Type": "tech_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_snow_angel_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 100,
+                    "Type": "healing",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "30m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 16,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_santas_suit": {
+        "Key": "upgrade_santas_suit",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 375,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_santas_suit_desc",
+            "Cooldown": 25,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 4,
+                    "Type": "duration",
+                    "LocTokenOverride": "ChimneyProofDuration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "DisplacementResistance",
+                    "Value": 80,
+                    "Type": "distance",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "GravityScale",
+                    "Value": 80,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied",
+                    "LocTokenOverride": "GravityScaleIncrease"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_gingerbread_man": {
+        "Key": "upgrade_gingerbread_man",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 6,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_gingerbread_man_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "3m",
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "StaminaCooldownReduction",
+                    "Value": 50,
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "MovementSpeedBonusDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_jolly_old_elf": {
+        "Key": "upgrade_jolly_old_elf",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 300,
+                    "Type": "health"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 7,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_jolly_old_elf_desc",
+            "Cooldown": 6,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "HealPercent",
+                    "Value": 6,
+                    "Type": "healing"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "25m",
+                    "Type": "distance"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_santas_sleigh": {
+        "Key": "upgrade_santas_sleigh",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Armor",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 150,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_santas_sleigh_desc",
+            "Cooldown": 75,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "140m",
+                    "Type": "range"
+                },
+                {
+                    "Key": "CombatBarrier",
+                    "Value": 500,
+                    "Type": "combat_barrier",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BarrierDuration",
+                    "Value": 15,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.5,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "PickupRadius": {
+                "Key": "PickupRadius",
+                "Value": "5.5m",
+                "Type": "distance"
+            },
+            "SpawnDistanceBehind": {
+                "Key": "SpawnDistanceBehind",
+                "Value": "15m",
+                "Type": "distance"
+            }
+        }
+    },
+    "upgrade_mistletoe": {
+        "Key": "upgrade_mistletoe",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 250,
+                    "Type": "health"
+                },
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 8,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_mistletoe_desc",
+            "Cooldown": 85,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "HealSharePercent",
+                    "Value": 100,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "LinkRadius",
+                    "Value": "20m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 13,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "20m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Info3": {
+            "Type": "Active",
+            "DescKey": "#upgrade_mistletoe_rescue_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "RescueHealthPercent",
+                    "Value": 20,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "RescueImmunityDuration",
+                    "Value": 1.5,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "MeetMoveSpeed": {
+                "Key": "MeetMoveSpeed",
+                "Value": "3m",
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_eight_maids_a_milking": {
+        "Key": "upgrade_eight_maids_a_milking",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Armor",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BulletLifestealPercent",
+                    "Value": 30,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "AbilityLifestealPercentHero",
+                    "Value": 30,
+                    "Type": "healing"
+                }
+            ],
+            "Alt": []
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_eight_maids_a_milking_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "MaxOverhealBarrierPercent",
+                    "Value": 60,
+                    "Type": "combat_barrier"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BarrierDuration",
+                    "Value": 180,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_icicle_drop": {
+        "Key": "upgrade_icicle_drop",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Tech",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechPower",
+                    "Value": 10
+                },
+                {
+                    "Key": "BonusHealth",
+                    "Value": 100,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_icicle_drop_desc",
+            "Cooldown": 13,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "Damage",
+                    "Value": 175,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 40,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "ImmobilizeDuration",
+                    "Value": 1.5,
+                    "Type": "duration",
+                    "StatusEffect": "Immobilize"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "6m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "CenterRadius",
+                    "Value": "3m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "SlowDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "IcePatchDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "40m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "ImpactDelay": {
+                "Key": "ImpactDelay",
+                "Value": 1,
+                "Type": "duration"
+            },
+            "IceSlipperyPercent": {
+                "Key": "IceSlipperyPercent",
+                "Value": 87.5,
+                "UsageFlags": "ConditionallyApplied"
+            }
+        }
+    },
+    "upgrade_jack_in_the_box": {
+        "Key": "upgrade_jack_in_the_box",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Tech",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechPower",
+                    "Value": 10
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_jack_in_the_box_desc",
+            "Cooldown": 15,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "Damage",
+                    "Value": 120.0,
+                    "Scale": {
+                        "Value": 0.9,
+                        "Type": "spirit"
+                    },
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "KnockUpDuration",
+                    "Value": 1,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "RevealDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "TechArmorDamageReduction",
+                    "Value": -15,
+                    "Type": "tech_armor_down",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "TriggerRadius",
+                    "Value": "7.5m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "ArmTime",
+                    "Value": 3,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "WindUpDelay",
+                    "Value": 0.75,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 80,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "15m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_santas_workshop": {
+        "Key": "upgrade_santas_workshop",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "ItemCooldownReduction",
+                    "Value": 25,
+                    "Type": "cooldown"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_santas_workshop_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "MinBonusSpirit",
+                    "Value": 20,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "MaxBonusSpirit",
+                    "Value": 50,
+                    "Type": "tech_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_gift_exchange": {
+        "Key": "upgrade_gift_exchange",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Armor",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Active",
+            "DescKey": "#upgrade_gift_exchange_desc",
+            "Cooldown": 30,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "CombatBarrier",
+                    "Value": 400,
+                    "Type": "combat_barrier",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "3m",
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BarrierDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "MovementSpeedBonusDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "25m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_gift_of_the_magi": {
+        "Key": "upgrade_gift_of_the_magi",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Weapon",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": [
+            "HeroFriendly"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusFireRate",
+                    "Value": 10
+                },
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 10,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "BonusClipSizePercent",
+                    "Value": 10
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_gift_of_the_magi_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "GiftFireRate",
+                    "Value": 40,
+                    "Type": "fire_rate"
+                },
+                {
+                    "Key": "GiftWeaponDamage",
+                    "Value": 40,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "GiftAmmo",
+                    "Value": 40,
+                    "Type": "bullet_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "GiftDuration",
+                    "Value": 120,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "FireRatePerGiftedKill",
+                    "Value": 4,
+                    "Type": "fire_rate"
+                },
+                {
+                    "Key": "WeaponDamagePerGiftedKill",
+                    "Value": 4,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "AmmoPerGiftedKill",
+                    "Value": 4,
+                    "Type": "bullet_damage"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "KillCreditWindow": {
+                "Key": "KillCreditWindow",
+                "Value": 3,
+                "Type": "duration"
+            }
+        }
+    },
+    "upgrade_advent_calendar": {
+        "Key": "upgrade_advent_calendar",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": true,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechResist",
+                    "Value": 6,
+                    "Type": "tech_armor_up"
+                },
+                {
+                    "Key": "BonusAbilityDurationPercent",
+                    "Value": 6,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_advent_calendar_desc",
+            "Cooldown": 4,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SpiritPowerPerLevel",
+                    "Value": 3,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "CompletedCooldownReduction",
+                    "Value": 35,
+                    "Type": "cooldown"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "MaxStacks": {
+                "Key": "MaxStacks",
+                "Value": 24
+            },
+            "MaxDoorsPerCast": {
+                "Key": "MaxDoorsPerCast",
+                "Value": 2
+            }
+        }
+    },
+    "upgrade_christmas_snare": {
+        "Key": "upgrade_christmas_snare",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechRangeMultiplier",
+                    "Value": 10,
+                    "Type": "distance"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_christmas_snare_desc",
+            "Cooldown": 30,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "Damage",
+                    "Value": 150,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "TetherRadius",
+                    "Value": "7m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 3.5,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "GravityScale",
+                    "Value": 50,
+                    "Type": "slow",
+                    "LocTokenOverride": "GravityScaleIncrease"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TechRadiusMultiplier": {
+                "Key": "TechRadiusMultiplier",
+                "Value": 10,
+                "Type": "distance"
+            },
+            "TangleSearchRadius": {
+                "Key": "TangleSearchRadius",
+                "Value": "14m",
+                "Type": "distance"
+            }
+        }
+    },
+    "upgrade_stroke_of_midnight": {
+        "Key": "upgrade_stroke_of_midnight",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechRangeMultiplier",
+                    "Value": 6,
+                    "Type": "distance"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_stroke_of_midnight_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "ResetIntervalMinutes",
+                    "Value": 5
+                },
+                {
+                    "Key": "ChimeHealPercent",
+                    "Value": 25,
+                    "Type": "healing"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TechRadiusMultiplier": {
+                "Key": "TechRadiusMultiplier",
+                "Value": 6,
+                "Type": "distance"
+            }
+        }
+    },
+    "upgrade_ghost_of_christmas_yet_to_come": {
+        "Key": "upgrade_ghost_of_christmas_yet_to_come",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Weapon",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusSprintSpeed",
+                    "Value": "4m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "BonusHealth",
+                    "Value": 200,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_ghost_of_christmas_yet_to_come_desc",
+            "Cooldown": 120,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BulletArmorReduction",
+                    "Value": -20,
+                    "Type": "bullet_armor_down",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "DoomDelay",
+                    "Value": 120,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "35m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.1,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "PulseInterval": {
+                "Key": "PulseInterval",
+                "Value": 2
+            },
+            "FinalWarningTime": {
+                "Key": "FinalWarningTime",
+                "Value": 3
+            },
+            "MarkedQuadrantCount": {
+                "Key": "MarkedQuadrantCount",
+                "Value": 3
+            }
+        }
+    },
+    "upgrade_ghost_of_christmas_present": {
+        "Key": "upgrade_ghost_of_christmas_present",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": true,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusHealth",
+                    "Value": 200,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_ghost_of_christmas_present_desc",
+            "Cooldown": 22,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "GhostCastDelay",
+                    "Value": 1.5,
+                    "Type": "cast"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "GhostCastWindow": {
+                "Key": "GhostCastWindow",
+                "Value": 4
+            },
+            "GhostLingerTime": {
+                "Key": "GhostLingerTime",
+                "Value": 1.5
+            },
+            "GhostCleanupTime": {
+                "Key": "GhostCleanupTime",
+                "Value": 20
+            },
+            "GhostMaxLifetime": {
+                "Key": "GhostMaxLifetime",
+                "Value": 45
+            },
+            "GhostToggleDuration": {
+                "Key": "GhostToggleDuration",
+                "Value": 8
+            },
+            "GhostSpawnDistance": {
+                "Key": "GhostSpawnDistance",
+                "Value": "2m"
+            },
+            "GhostAimOffset": {
+                "Key": "GhostAimOffset",
+                "Value": "3m"
+            },
+            "GhostAimRetrySteps": {
+                "Key": "GhostAimRetrySteps",
+                "Value": 3
+            },
+            "GhostAimUnitRadius": {
+                "Key": "GhostAimUnitRadius",
+                "Value": "1m"
+            },
+            "GhostAimMaxDistance": {
+                "Key": "GhostAimMaxDistance",
+                "Value": "30m"
+            },
+            "GhostAimNavSearchDistance": {
+                "Key": "GhostAimNavSearchDistance",
+                "Value": "10m"
+            },
+            "GhostMoveArriveDistance": {
+                "Key": "GhostMoveArriveDistance",
+                "Value": "4m"
+            },
+            "GhostRecastGraceCooldown": {
+                "Key": "GhostRecastGraceCooldown",
+                "Value": 0.5
+            },
+            "GhostMeleeWindow": {
+                "Key": "GhostMeleeWindow",
+                "Value": 1
+            },
+            "GhostRangePercent": {
+                "Key": "GhostRangePercent",
+                "Value": 40
+            }
+        }
+    },
+    "upgrade_second_helpings": {
+        "Key": "upgrade_second_helpings",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "HealAmpCastPercent",
+                    "Value": 25
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_second_helpings_desc",
+            "Cooldown": 45,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "UltimateCooldownCut",
+                    "Value": 60,
+                    "Type": "cooldown"
+                },
+                {
+                    "Key": "SpiritPowerPerHelping",
+                    "Value": 15,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "HelpingHealPercent",
+                    "Value": 40,
+                    "Type": "healing"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "KillCreditWindow",
+                    "Value": 3,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AtTheTableDuration",
+                    "Value": 20,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "HealAmpRegenPercent": {
+                "Key": "HealAmpRegenPercent",
+                "Value": 25
+            }
+        }
+    },
+    "upgrade_star_of_wonder": {
+        "Key": "upgrade_star_of_wonder",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Tech",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechPower",
+                    "Value": 15
+                },
+                {
+                    "Key": "TechResist",
+                    "Value": 12,
+                    "Type": "tech_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_star_of_wonder_desc",
+            "Cooldown": 22,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DPS",
+                    "Value": 100.0,
+                    "Scale": {
+                        "Value": 0.25,
+                        "Type": "spirit"
+                    },
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "Radius",
+                    "Value": "6m",
+                    "Type": "distance"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "FollowSpeed",
+                    "Value": "8m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "30m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TickRate": {
+                "Key": "TickRate",
+                "Value": 0.25
+            },
+            "RevealDuration": {
+                "Key": "RevealDuration",
+                "Value": 4,
+                "Type": "duration"
+            },
+            "RetargetRange": {
+                "Key": "RetargetRange",
+                "Value": "30m",
+                "Type": "distance"
+            }
+        }
+    },
+    "upgrade_letter_to_santa": {
+        "Key": "upgrade_letter_to_santa",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_letter_to_santa_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "DeliveryDelay",
+                    "Value": 360,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_rolling_snowball": {
+        "Key": "upgrade_rolling_snowball",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "AllEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechResist",
+                    "Value": 10,
+                    "Type": "tech_armor_up"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_rolling_snowball_desc",
+            "Cooldown": 13,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "MaxDamage",
+                    "Value": 300.0,
+                    "Scale": {
+                        "Value": 0.6,
+                        "Type": "spirit"
+                    },
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "KnockUpDuration",
+                    "Value": 1.75,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 40,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "GroundDashReductionPercent",
+                    "Value": -30,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "SlowDuration",
+                    "Value": 4,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "MaxWidth",
+                    "Value": "17.5m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "FullStrengthDistance",
+                    "Value": "20m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "100m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCastDelay": {
+                "Key": "AbilityCastDelay",
+                "Value": 0.2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "MinDamage": {
+                "Key": "MinDamage",
+                "Value": 100,
+                "Type": "tech_damage"
+            },
+            "StartWidth": {
+                "Key": "StartWidth",
+                "Value": "1m",
+                "Type": "distance"
+            },
+            "DamagePerEnemy": {
+                "Key": "DamagePerEnemy",
+                "Value": 15,
+                "Type": "tech_damage"
+            },
+            "WidthPerEnemy": {
+                "Key": "WidthPerEnemy",
+                "Value": "0.5m",
+                "Type": "distance"
+            },
+            "MinKnockUpDuration": {
+                "Key": "MinKnockUpDuration",
+                "Value": 0.5,
+                "Type": "duration"
+            }
+        }
+    },
+    "upgrade_north_wind": {
+        "Key": "upgrade_north_wind",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "Hero",
+            "Trooper",
+            "Neutral"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusAbilityDurationPercent",
+                    "Value": 10,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BonusHealth",
+                    "Value": 175,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_north_wind_desc",
+            "Cooldown": 25,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "HeadwindSlowPercent",
+                    "Value": 60,
+                    "Type": "slow"
+                },
+                {
+                    "Key": "TailwindSpeedPercent",
+                    "Value": 40,
+                    "Type": "move_speed"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BulletBlowAwayChance",
+                    "Value": 50,
+                    "Type": "bullet_armor_up"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 12,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "ConeRange",
+                    "Value": "30m",
+                    "Type": "distance",
+                    "LocTokenOverride": "WindRange"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "ConeAngle": {
+                "Key": "ConeAngle",
+                "Value": 75
+            },
+            "StandingPushSpeed": {
+                "Key": "StandingPushSpeed",
+                "Value": "4m",
+                "Type": "move_speed"
+            },
+            "FirstGustDuration": {
+                "Key": "FirstGustDuration",
+                "Value": 1,
+                "Type": "duration"
+            },
+            "FirstGustHeadwindSlowPercent": {
+                "Key": "FirstGustHeadwindSlowPercent",
+                "Value": 90,
+                "Type": "slow"
+            },
+            "FirstGustTailwindSpeedPercent": {
+                "Key": "FirstGustTailwindSpeedPercent",
+                "Value": 60,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_peppermint": {
+        "Key": "upgrade_peppermint",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "Stamina",
+                    "Value": 1
+                }
+            ],
+            "Alt": []
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_peppermint_desc",
+            "Cooldown": 8,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "StaminaStolen",
+                    "Value": 1
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_wind_up_toy": {
+        "Key": "upgrade_wind_up_toy",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusSprintSpeed",
+                    "Value": "2m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "BonusHealth",
+                    "Value": 75,
+                    "Type": "health"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_wind_up_toy_desc",
+            "Cooldown": 10,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SpiritPower",
+                    "Value": 20,
+                    "Type": "tech_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "TechRangeMultiplierBuff",
+                    "Value": 25,
+                    "Type": "distance",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BonusAbilityDurationPercent",
+                    "Value": 10,
+                    "Type": "duration",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "WindUpDelay",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TechRadiusMultiplierBuff": {
+                "Key": "TechRadiusMultiplierBuff",
+                "Value": 25,
+                "Type": "distance",
+                "UsageFlags": "ConditionallyApplied"
+            }
+        }
+    },
+    "upgrade_sugar_cookie": {
+        "Key": "upgrade_sugar_cookie",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Active",
+            "DescKey": "#upgrade_sugar_cookie_desc",
+            "Cooldown": 22,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusHealthRegen",
+                    "Value": 30,
+                    "Type": "healing",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BonusSpirit",
+                    "Value": 30,
+                    "Type": "tech_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "StaminaCooldownReduction",
+                    "Value": 250,
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 8,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "TechPowerReduction",
+                    "Value": -30,
+                    "Type": "tech_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "CrashDuration",
+                    "Value": 7,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_snow_day": {
+        "Key": "upgrade_snow_day",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusAbilityDurationPercent",
+                    "Value": 9,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_snow_day_desc",
+            "Cooldown": 120,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BulletArmorReduction",
+                    "Value": -15,
+                    "Type": "bullet_armor_down",
+                    "UsageFlags": "ConditionallyApplied",
+                    "LocTokenOverride": "EnemyStructureResist"
+                },
+                {
+                    "Key": "BulletResist",
+                    "Value": 70,
+                    "Type": "bullet_armor_up",
+                    "UsageFlags": "ConditionallyApplied",
+                    "LocTokenOverride": "AlliedStructureResist"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 7,
+                    "Type": "duration",
+                    "LocTokenOverride": "FreezeDuration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TechArmorDamageReduction": {
+                "Key": "TechArmorDamageReduction",
+                "Value": -15,
+                "Type": "tech_armor_down",
+                "UsageFlags": "ConditionallyApplied"
+            },
+            "TechResist": {
+                "Key": "TechResist",
+                "Value": 70,
+                "Type": "tech_armor_up",
+                "UsageFlags": "ConditionallyApplied"
+            }
+        }
+    },
+    "upgrade_lump_of_coal": {
+        "Key": "upgrade_lump_of_coal",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Weapon",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusClipSizePercent",
+                    "Value": 20
+                },
+                {
+                    "Key": "BaseAttackDamagePercent",
+                    "Value": 10,
+                    "Type": "bullet_damage"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_lump_of_coal_desc",
+            "Cooldown": 18,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "Damage",
+                    "Value": 50,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "GunDPSSeconds",
+                    "Value": 0.6,
+                    "Type": "bullet_damage"
+                },
+                {
+                    "Key": "CooldownIncrease",
+                    "Value": 10,
+                    "Type": "cooldown"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BulletArmorReduction",
+                    "Value": -10,
+                    "Type": "bullet_armor_down",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "DebuffDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_wish_you_were_here": {
+        "Key": "upgrade_wish_you_were_here",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "OutOfCombatHealthRegen",
+                    "Value": 5,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "BonusMoveSpeed",
+                    "Value": "1m",
+                    "Type": "move_speed"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_wish_you_were_here_desc",
+            "Cooldown": 4,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "DistantDamagePercent",
+                    "Value": 15,
+                    "Type": "tech_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 35,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "FireRateSlow",
+                    "Value": 35,
+                    "Type": "fire_rate",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "MinDistance",
+                    "Value": "18m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "SlowDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_white_elephant": {
+        "Key": "upgrade_white_elephant",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Tech",
+        "Activation": "Press",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Active",
+            "DescKey": "#upgrade_white_elephant_desc",
+            "Cooldown": 80,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SwapDuration",
+                    "Value": 35,
+                    "Type": "duration"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityCastRange",
+                    "Value": "20m",
+                    "Type": "range"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_white_elephant_gift": {
+        "Key": "upgrade_white_elephant_gift",
+        "Name": null,
+        "Description": null,
+        "Cost": 800,
+        "Tier": 1,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Active",
+            "DescKey": "#upgrade_white_elephant_gift_desc",
+            "Cooldown": 20,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "BonusSpirit",
+                    "Value": 2,
+                    "Type": "tech_damage",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 12,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_krampusnacht": {
+        "Key": "upgrade_krampusnacht",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "HeroEnemy",
+            "TrooperEnemy",
+            "MinionEnemy",
+            "Neutral"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 8,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_krampusnacht_desc",
+            "Cooldown": 45,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "FearDuration",
+                    "Value": 1.4,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BulletArmorReduction",
+                    "Value": -20,
+                    "Type": "bullet_armor_down",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "TechArmorDamageReduction",
+                    "Value": -20,
+                    "Type": "tech_armor_down",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "HealStealPercent",
+                    "Value": 50,
+                    "Type": "healing"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "Radius",
+                    "Value": "11m",
+                    "Type": "distance"
+                },
+                {
+                    "Key": "ResistReductionDuration",
+                    "Value": 7,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
+    "upgrade_shake_the_globe": {
+        "Key": "upgrade_shake_the_globe",
+        "Name": null,
+        "Description": null,
+        "Cost": 6400,
+        "Tier": 4,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": [
+            "Hero"
+        ],
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "TechRangeMultiplier",
+                    "Value": 20,
+                    "Type": "distance"
+                },
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 20,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_shake_the_globe_desc",
+            "Cooldown": 95,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "Damage",
+                    "Value": 200,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "SlowPercent",
+                    "Value": 40,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "GroundDashReductionPercent",
+                    "Value": -40,
+                    "Type": "slow",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "AirTime",
+                    "Value": 1.5,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 3,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Info3": {
+            "Type": "Active",
+            "DescKey": "#upgrade_shake_the_globe_allies_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "AllyHealPercent",
+                    "Value": 30,
+                    "Type": "healing"
+                },
+                {
+                    "Key": "BonusMoveSpeedPercent",
+                    "Value": 40,
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "DashSpeedPercent",
+                    "Value": 40,
+                    "Type": "move_speed",
+                    "UsageFlags": "ConditionallyApplied"
+                },
+                {
+                    "Key": "BuffDuration",
+                    "Value": 5,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "TechRadiusMultiplier": {
+                "Key": "TechRadiusMultiplier",
+                "Value": 20,
+                "Type": "distance"
+            }
+        }
+    },
+    "upgrade_not_a_snowman": {
+        "Key": "upgrade_not_a_snowman",
+        "Name": null,
+        "Description": null,
+        "Cost": 3200,
+        "Tier": 3,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "StatusResistancePercent",
+                    "Value": 15,
+                    "Type": "debuff_resist"
+                },
+                {
+                    "Key": "CooldownReduction",
+                    "Value": 6,
+                    "Type": "cooldown"
+                }
+            ],
+            "Alt": []
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_not_a_snowman_desc",
+            "Cooldown": 50,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "SpiritPowerPerSecond",
+                    "Value": 8,
+                    "Type": "tech_damage"
+                },
+                {
+                    "Key": "SpiritResistPerSecond",
+                    "Value": 3,
+                    "Type": "tech_armor_up"
+                },
+                {
+                    "Key": "SnowmanHeavyMeleeHits",
+                    "Value": 2,
+                    "Type": "melee_damage"
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "AbilityDuration",
+                    "Value": 15,
+                    "Type": "duration"
+                },
+                {
+                    "Key": "BuffDuration",
+                    "Value": 10,
+                    "Type": "duration"
+                }
+            ]
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "SnowmanSpacing": {
+                "Key": "SnowmanSpacing",
+                "Value": "4m",
+                "Type": "distance"
+            }
+        }
+    },
+    "upgrade_six_geese_a_laying": {
+        "Key": "upgrade_six_geese_a_laying",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Tech",
+        "Activation": "InstantCast",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "OutgoingDamagePenaltyPercent",
+                    "Value": -12
+                }
+            ],
+            "Alt": [
+                {
+                    "Key": "BonusSprintSpeed",
+                    "Value": "1m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "OutOfCombatHealthRegen",
+                    "Value": 1,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Active",
+            "DescKey": "#upgrade_six_geese_a_laying_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [
+                {
+                    "Key": "EggSoulsPerMinute",
+                    "Value": 100,
+                    "Type": "souls"
+                }
+            ],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityChannelTime": {
+                "Key": "AbilityChannelTime",
+                "Value": 2,
+                "Type": "cast"
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            },
+            "SoulsPerBuff": {
+                "Key": "SoulsPerBuff",
+                "Value": 80,
+                "Type": "souls"
+            }
+        }
+    },
+    "upgrade_six_geese_a_laying_hatched": {
+        "Key": "upgrade_six_geese_a_laying_hatched",
+        "Name": null,
+        "Description": null,
+        "Cost": 1600,
+        "Tier": 2,
+        "Slot": "Tech",
+        "Activation": "Passive",
+        "Components": null,
+        "TargetTypes": null,
+        "ShopFilters": null,
+        "IsDisabled": false,
+        "StreetBrawl": false,
+        "IsImbue": false,
+        "Info1": {
+            "Type": "Innate",
+            "DescKey": null,
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": [
+                {
+                    "Key": "BonusSprintSpeed",
+                    "Value": "1m",
+                    "Type": "move_speed"
+                },
+                {
+                    "Key": "OutOfCombatHealthRegen",
+                    "Value": 1,
+                    "Type": "healing"
+                }
+            ]
+        },
+        "Info2": {
+            "Type": "Passive",
+            "DescKey": "#upgrade_six_geese_a_laying_hatched_desc",
+            "Cooldown": null,
+            "ChargeUp": null,
+            "Main": [],
+            "Alt": []
+        },
+        "Other": {
+            "AbilityUnitTargetLimit": {
+                "Key": "AbilityUnitTargetLimit",
+                "Value": 1
+            },
+            "AbilityCooldownBetweenCharge": {
+                "Key": "AbilityCooldownBetweenCharge",
+                "Value": -1.0,
+                "Type": "charge_cooldown"
+            },
+            "ChannelMoveSpeed": {
+                "Key": "ChannelMoveSpeed",
+                "Value": -1,
+                "Type": "move_speed"
+            }
+        }
+    },
     "cosmetic_ability_snowball": {
         "Key": "cosmetic_ability_snowball",
         "Name": "Snowball",

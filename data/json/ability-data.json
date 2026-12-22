@@ -841,7 +841,15 @@
                 "AbilityCharges": 1,
                 "PullDistance": 7
             }
-        ]
+        ],
+        "WeaponDamageBuffModifier": {
+            "Class": "BabaBubblingBrewBuff",
+            "Subclass": "BabaBubblingBrewWeaponDamageBuff"
+        },
+        "WeaponDamageDebuffModifier": {
+            "Class": "BabaBubblingBrewWeaponDamageDebuff",
+            "Subclass": "BabaBubblingBrewWeaponDamageDebuff"
+        }
     },
     "ability_baba_hexing_brew": {
         "AbilityCastRange": {
@@ -4318,7 +4326,8 @@
             "Subclass": "Hotel",
             "EnabledStateMask": [
                 "InvalidTeleportTarget",
-                "IgnoreOutOfPlayAreaCheck"
+                "IgnoreOutOfPlayAreaCheck",
+                "EscapableByTeleport"
             ]
         },
         "HotelTimeScale": null,
@@ -7454,7 +7463,8 @@
                     "Class": "IcedomeAuramodifierBase",
                     "Subclass": "Debuff",
                     "EnabledStateMask": [
-                        "Slowed"
+                        "Slowed",
+                        "Cold"
                     ],
                     "Duration": 0.5
                 }
@@ -7466,7 +7476,8 @@
                     "Class": "Base",
                     "Subclass": "FreezeDebuff",
                     "EnabledStateMask": [
-                        "CommandRestricted"
+                        "CommandRestricted",
+                        "Cold"
                     ]
                 }
             }
@@ -7570,7 +7581,10 @@
             "Subclass": "EnemyAura",
             "ProvidedByAura": {
                 "Class": "CitadelIceGrenadeChill",
-                "Subclass": "Chill"
+                "Subclass": "Chill",
+                "EnabledStateMask": [
+                    "Cold"
+                ]
             }
         },
         "FriendlyAuraModifier": {
@@ -7590,7 +7604,10 @@
         },
         "IceGrenadeSlowModifier": {
             "Class": "IcegrenadeDebuff",
-            "Subclass": "KelvinIceGrenadeSlow"
+            "Subclass": "KelvinIceGrenadeSlow",
+            "EnabledStateMask": [
+                "Cold"
+            ]
         },
         "IsDisabled": false,
         "Key": "ability_ice_grenade",
@@ -7679,7 +7696,8 @@
             "Subclass": "IcebeamStackingSlow",
             "BuildUpDecayDelay": 0.4,
             "EnabledStateMask": [
-                "Slowed"
+                "Slowed",
+                "Cold"
             ],
             "StatusEffectPriority": 50
         },
