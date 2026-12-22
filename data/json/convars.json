@@ -1355,8 +1355,16 @@
     "citadel_chat_typing_indicator_fade_time": 5,
     "citadel_check_walk_on_skyclip": true,
     "citadel_christmas_broker_enabled": {
-        "value": false,
+        "value": true,
         "description": "Is the Christmas broker enabled?"
+    },
+    "citadel_christmas_broker_show_unfinished_items": {
+        "value": false,
+        "description": "Show unfinished items in the Christmas Broker shop view"
+    },
+    "citadel_christmas_broker_unlimited_offers": {
+        "value": false,
+        "description": "Give players a new broker offer every visit (normally one per stock tier)"
     },
     "citadel_cinematic_intro_duration_npc": {
         "value": 7.5,
@@ -1457,7 +1465,7 @@
         "description": "Seed used to roll the corrupted item penalties at match start.  0 rolls a random seed."
     },
     "citadel_corrupted_penalty_variance": {
-        "value": 15,
+        "value": 35,
         "description": "Percent each corrupted penalty magnitude can roll above or below its authored value each match. Results round away from zero to whole numbers."
     },
     "citadel_crate_client_notification_time": 30,
@@ -2051,6 +2059,7 @@
         "value": 1,
         "description": "Juggle minigame: counts, popups, telegraph spin, shatter and VO."
     },
+    "citadel_hideout_button_force_enabled": false,
     "citadel_hideout_button_interact_distance": 120,
     "citadel_hideout_camera_level_enter": {
         "value": 5,
@@ -2166,6 +2175,14 @@
     "citadel_instant_ping_cancel_time": {
         "value": 0.5,
         "description": "Holding the instant ping key longer than this cancels the ping."
+    },
+    "citadel_interact_hold_time": {
+        "value": 1,
+        "description": "How long interact has to be held on a hideout button to do its alternate action"
+    },
+    "citadel_interact_tap_time": {
+        "value": 0.2,
+        "description": "On a hideout button with an alternate action, releasing interact within this long does the main action. Releasing later does nothing."
     },
     "citadel_item_draft_enabled": {
         "value": 1,
@@ -2511,8 +2528,8 @@
         "value": 0,
         "description": "Tracks the local settings for the new player progress so they can be synchronized with the GC for client authoratative progress"
     },
-    "citadel_new_years_fireworks_epoch_override": 1798779600,
     "citadel_new_years_fireworks_force_start": 0,
+    "citadel_new_years_fireworks_start_time": 1798779600,
     "citadel_news_entries_list_request_count": 10,
     "citadel_news_entry_override_latest": 0,
     "citadel_no_orbs_on_hero_kill": true,
@@ -3250,6 +3267,10 @@
     "citadel_shooting_test_target_attachment": "ability_attach",
     "citadel_shooting_test_tracker_window": 5,
     "citadel_shop_always_show_names": true,
+    "citadel_shop_christmas_broker_items_only": {
+        "value": false,
+        "description": "Only show Christmas Broker items in the hero testing shop"
+    },
     "citadel_shop_default_tab": -1,
     "citadel_shop_filters_and_mode": false,
     "citadel_shop_hide_empty_tiers": {
